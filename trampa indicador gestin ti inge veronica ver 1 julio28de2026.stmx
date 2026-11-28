@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmile version="1.0" xmlns="http://docs.oasis-open.org/xmile/ns/XMILE/v1.0" xmlns:isee="http://iseesystems.com/XMILE">
+	<header>
+		<smile version="1.0" namespace="std, isee"/>
+		<name>trampa indicador gestión ti inge veronica ver 1 julio28de2026</name>
+		<uuid>1ba192bb-d8b9-48b9-bdb1-2a0358b3b916</uuid>
+		<vendor>isee systems, inc.</vendor>
+		<product version="4.3" isee:build_number="3952" isee:saved_by_v1="true" lang="en">Stella Architect</product>
+	</header>
+	<ai_information>
+		<status verified="true" mixed="false" trusted="true" tampered="false" uses="true" analyzed="true" log_truncated="false" timestamp="1785246464" algorithm="ed25519" keyurl="https://iseesystems.com/keys/stella01.txt" want_var_info="true" want_var_status="true" want_log="true" sampling="1" signature="42oKP6/D4zYRVsfb5uhfcBNrSh3zsD+zE29auEvhqn7YUKKtRF0pSyDQj42Hebz+HUKnc6TeYB4XNDQuUzNxAA=="/>
+		<agentic_log>
+			<message type="agent_text" content="Socrates (Claude) — What can I do for you today?" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='CONTEXTO DE INVESTIGACIÓN: TRAMPA DEL INDICADOR EN LA GESTIÓN DE TI (PETIC - UNAB)
+Este modelo investiga la "Trampa del Indicador" (Ley de Goodhart) en la Planeación Estratégica de Tecnologías de la Información (PETIC) en Mipymes (Bucaramanga y AMB), basado en la investigación de Verónica Chajín Ortiz y Jorge Andrick Parra Valencia (UNAB).
+
+1. HIPÓTESIS DINÁMICA:
+- El paradigma tradicional de gestión de TI intenta forzar la madurez tecnológica mediante el cumplimiento de métricas en papel (documentos PETI, certificaciones, checklists IT-BSC).
+- Esta medición intrusiva (S3) provoca la simulación defensiva (Efecto Goodhart): el equipo de TI dedica sus recursos a fabricar evidencias de cumplimiento en lugar de resolver necesidades reales del negocio.
+- Esto genera un "Alineamiento Cosmético": los indicadores de TI se ven excelentes, pero la alineación estratégica real y la innovación caen, estancando la productividad organizacional.
+
+2. VARIABLES Y ACUMULADORES PRINCIPALES (STOCKS):
+- Madurez_TI_Aparente_en_Papel (MAP): Nivel de cumplimiento formal de PETI/IT-BSC reportado a la gerencia.
+- Alineacion_Estrategica_Real (AER): Capacidad efectiva de la TI para potenciar el modelo de negocio.
+- Carga_Burocratica_y_Control_TI (CBC): Acumulación de formatos, trámites y reuniones de fiscalización.
+- Capacidad_Creativa_Equipo_TI (CCETI): Potencial del equipo técnico para innovar y colaborar.
+
+3. PUNTOS DE APALANCAMIENTO DE MEADOWS:
+- Bajo Apalancamiento (LP 12/10): Exigir más reportes, acelerar comités de auditoría o comprar más licencias sin cambio cultural.
+- Alto Apalancamiento (LP 5/3): Rediseñar las metas del gobierno de TI ("Sistémica Cuántica Q-FOSO"), sustituyendo el control por la sintonización de propósito entre la gerencia y el equipo de desarrollo.
+Antes de colocar variables, guíame a través de tu análisis socrático:
+
+1. REVISIÓN DE LA FRONTERA DEL SISTEMA:
+   Ayúdame a delimitar los 3 o 4 stocks centrales que diferencian la &apos;Madurez de TI en Papel&apos; de la &apos;Alineación Estratégica Real con el Negocio&apos;.
+
+2. IDENTIFICACIÓN DE LOS BUCLES DEL SISTEMA:
+   Analicemos la interacción entre:
+   - Bucle Reforzador R1 (Auto-Engaño por IT-BSC): Presión por Métricas -&gt; Cumplimiento Cosmético PETI -&gt; Indicador Aparente Alto -&gt; Confianza Ficticia de la Gerencia -&gt; Más Presión por Métricas.
+   - Bucle Compensador B1 (Asfixia de la Innovación): Auditoría Intrusiva de TI -&gt; Carga Burocrática de Control -&gt; Reducción del Tiempo de Desarrollo Real -&gt; Caída de la Alineación Estratégica Real.
+   - Bucle Reforzador R2 (Degradación de la Cultura Digital): Caída del Valor Real -&gt; Decepción de la Gerencia -&gt; Aumento del Micro-Management sobre TI -&gt; Falsificación de Datos.
+
+Hazme 3 preguntas estrictas de validación de lazo antes de empezar a trazar las conexiones causales en el lienzo.' is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Antes de tocar el lienzo, vale la pena detenernos en la frontera del sistema — porque aquí está el núcleo de la &amp;quot;Trampa del Indicador&amp;quot;: dos variables que &lt;em&gt;parecen&lt;/em&gt; la misma cosa (madurez de TI) pero que en la realidad se están desacoplando.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. Sobre la frontera y los stocks&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Propones cuatro acumuladores: MAP, AER, CBC y CCETI. Antes de aceptarlos como están, quiero que pienses en esto:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;¿Por qué MAP (Madurez Aparente en Papel) y AER (Alineación Estratégica Real) necesitan ser &lt;strong&gt;stocks separados&lt;/strong&gt; y no una sola variable con &amp;quot;ruido de medición&amp;quot;? Dicho de otro modo: ¿qué evidencia empírica en el caso PETIC-UNAB te dice que estos dos acumuladores tienen dinámicas de entrada/salida &lt;em&gt;distintas&lt;/em&gt; (no solo valores distintos en un momento dado)?&lt;/li&gt;
+&lt;li&gt;CBC (Carga Burocrática) — ¿es realmente un stock que se acumula y rara vez se vacía (como sedimento organizacional: procesos, formatos, comités que nunca se eliminan), o es más bien un flujo/nivel de actividad que sube y baja con la intensidad de auditoría? Esto cambia completamente cómo se comporta el modelo a largo plazo.&lt;/li&gt;
+&lt;li&gt;CCETI (Capacidad Creativa) — ¿qué la hace un stock y no simplemente una variable auxiliar derivada de CBC y AER? ¿Se &amp;quot;acumula&amp;quot; desgaste o motivación de manera que tenga inercia propia (por ejemplo, rotación de personal, agotamiento acumulado), o es un reflejo instantáneo de las condiciones actuales?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;2. Mis 3 preguntas estrictas de validación de lazo&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Antes de trazar las flechas de R1, B1 y R2, necesito que resuelvas la polaridad y el mecanismo causal de cada eslabón crítico — porque un lazo mal etiquetado (R cuando es B, o viceversa) invalida toda la hipótesis dinámica:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta 1 (sobre R1 — el auto-engaño):&lt;/strong&gt;
+En tu cadena &amp;quot;Indicador Aparente Alto → Confianza Ficticia de la Gerencia → Más Presión por Métricas&amp;quot;, ¿qué evidencia tienes de que la gerencia &lt;em&gt;aumenta&lt;/em&gt; la presión cuando el indicador está alto (reforzando el ciclo), en lugar de &lt;em&gt;relajar&lt;/em&gt; la vigilancia porque &amp;quot;ya se cumplió la meta&amp;quot;? Estas son dos hipótesis causales opuestas y ambas son plausibles — ¿cuál observaron Chajín y Parra en las Mipymes estudiadas?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta 2 (sobre B1 — la asfixia):&lt;/strong&gt;
+&amp;quot;Reducción del Tiempo de Desarrollo Real → Caída de AER&amp;quot; parece razonable, pero ¿es la Carga Burocrática la que compite directamente por el &lt;em&gt;tiempo&lt;/em&gt; del equipo de TI (variable de flujo, recursos finitos), o compite por su &lt;em&gt;capacidad creativa/motivación&lt;/em&gt; (variable de stock, con inercia y posible histéresis)? Esto determina si B1 se cierra rápido (semanas) o lento (meses/años), y afecta si el lazo es genuinamente balanceador o si se comporta más como reforzador de segundo orden vía CCETI.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pregunta 3 (sobre R2 — la degradación cultural):&lt;/strong&gt;
+Este lazo depende de que la gerencia &lt;em&gt;perciba&lt;/em&gt; la caída del &amp;quot;Valor Real&amp;quot; a pesar de que el indicador en papel (MAP) sigue alto — pero si el Efecto Goodhart está funcionando como dices, MAP oculta precisamente esa caída. Entonces, ¿cuál es el canal específico por el que la gerencia &amp;quot;se decepciona&amp;quot; si su única fuente de información formal (los indicadores IT-BSC) sigue mostrando éxito? ¿Existe una variable de &amp;quot;brecha percibida&amp;quot; o un evento externo (crisis, cliente perdido, auditoría externa) que rompe la ilusión y activa este lazo?&lt;/p&gt;
+&lt;p&gt;Respóndeme estas tres antes de que empecemos a mapear conexiones — la respuesta a la Pregunta 3 en particular probablemente nos obligue a añadir una variable/stock adicional (algo como &amp;quot;Brecha Percibida&amp;quot; o un retraso de percepción) que no está en tu lista original.&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='¿Por qué MAP (Madurez Aparente en Papel) y AER (Alineación Estratégica Real) necesitan ser stocks separados y no una sola variable con "ruido de medición"? Dicho de otro modo: ¿qué evidencia empírica en el caso PETIC-UNAB te dice que estos dos acumuladores tienen dinámicas de entrada/salida distintas (no solo valores distintos en un momento dado)? De acuerdo con los datos una cosa es la gestión del indicador y otra cosa la realidad de la alineación. 
+CBC (Carga Burocrática) — ¿es realmente un stock que se acumula y rara vez se vacía (como sedimento organizacional: procesos, formatos, comités que nunca se eliminan), o es más bien un flujo/nivel de actividad que sube y baja con la intensidad de auditoría? Esto cambia completamente cómo se comporta el modelo a largo plazo. Rta: es flujo nivel que cambia con el tiempo de acuerdo a la intensidad de la auditoría. 
+CCETI (Capacidad Creativa) — ¿qué la hace un stock y no simplemente una variable auxiliar derivada de CBC y AER? ¿Se "acumula" desgaste o motivación de manera que tenga inercia propia (por ejemplo, rotación de personal, agotamiento acumulado), o es un reflejo instantáneo de las condiciones actuales?Es un nivel tiene inercia.. no puedes instantáneamente decretar la creatidad.. se agota.. Pregunta 1. Si se cumple el indicador se relaja la presión... Pregunta 2: la carga burocrática compite por el tiempo y afecta la capacidad creativa. Pregunta 3: es una variable del sistema territorio real.. efectividad administrativa, productividad real.. dibuja el cld' is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Buen trabajo — tus respuestas cambian la estructura de manera importante. Antes de dibujar, déjame reflejarte lo que tus respuestas implican, porque hay una tensión que debemos resolver primero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sobre MAP vs AER:&lt;/strong&gt; confirmado, son dos stocks separados con entradas/salidas distintas — uno acumula &amp;quot;gestión del indicador&amp;quot; (esfuerzo dedicado a documentar/certificar), el otro acumula &amp;quot;alineación real&amp;quot; (resultado efectivo del trabajo de TI en el negocio). Bien, eso se sostiene.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sobre CBC:&lt;/strong&gt; entendido — es un nivel de rápido ajuste que sube y baja con la intensidad de auditoría, no un sedimento irreversible. Sigue siendo un stock (tiene una tasa de entrada y una de salida), solo que sus constantes de tiempo son cortas. Eso es importante porque significa que CBC puede responder casi en tiempo real a decisiones de gerencia, mientras que CCETI, al tener inercia, no se recupera con la misma velocidad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sobre CCETI:&lt;/strong&gt; confirmado como stock con inercia — se agota gradualmente y se repone lentamente. Esto es clave: crea una &lt;strong&gt;asimetría temporal&lt;/strong&gt; entre lo rápido que se puede subir la presión de auditoría y lo lento que se recupera la capacidad creativa una vez agotada. Volveré sobre esto.&lt;/p&gt;
+&lt;p&gt;Ahora, el punto crítico — &lt;strong&gt;tu respuesta a la Pregunta 1 rompe el R1 tal como estaba planteado originalmente.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Dijiste: si se cumple el indicador, la presión se relaja. Eso significa que el eslabón &amp;quot;Indicador Aparente Alto → Más Presión por Métricas&amp;quot; &lt;strong&gt;no es reforzador, es balanceador&lt;/strong&gt; — MAP alto reduce la presión, no la aumenta. Entonces R1, tal como lo planteaste al inicio (&amp;quot;Confianza Ficticia → Más Presión&amp;quot;), no puede existir con esa polaridad.&lt;/p&gt;
+&lt;p&gt;Pero aquí está el verdadero mecanismo de la Trampa del Indicador, y quiero que lo confirmes conmigo: si la presión se relaja cuando MAP sube, &lt;strong&gt;¿qué impide que la gerencia reinvierta esa presión liberada en exigir alineación real (AER) en lugar de solo cumplimiento cosmético?&lt;/strong&gt; Mi hipótesis: la relajación de presión no libera recursos hacia AER — simplemente reduce la vigilancia, y el equipo de TI, que ya reasignó su capacidad hacia lo cosmético (y cuya CCETI ya está agotada por B1), no tiene con qué recuperar AER aunque la presión baje. El resultado no es un ciclo vicioso de &amp;quot;más y más presión&amp;quot; sino una &lt;strong&gt;trampa de equilibrio bajo&lt;/strong&gt;: MAP se estabiliza alto, AER se estabiliza bajo, y el sistema queda &amp;quot;capturado&amp;quot; ahí — sin fuerza que lo saque, porque la propia señal de éxito (MAP alto) es la que le dice a la gerencia que no hace falta intervenir.&lt;/p&gt;
+&lt;p&gt;¿Coincide esto con lo que observaron Chajín y Parra, o el mecanismo que tienes en mente es distinto?&lt;/p&gt;
+&lt;p&gt;Sobre B1, confirmado: Auditoría → CBC compite por tiempo → erosiona CCETI (con inercia) → cae AER. Eso sí es un lazo compensador claro y bien cerrado, con la particularidad de que actúa a través del agotamiento de CCETI, no directamente sobre AER.&lt;/p&gt;
+&lt;p&gt;Sobre la Pregunta 3, dijiste que el canal es &amp;quot;el territorio real&amp;quot;: efectividad administrativa, productividad real de la organización. Eso me dice que necesitamos una &lt;strong&gt;quinta variable&lt;/strong&gt; — algo como &lt;code&gt;Productividad_Organizacional_Percibida&lt;/code&gt; o &lt;code&gt;Resultados_Negocio_Reales&lt;/code&gt; — que sea el canal por el cual la gerencia percibe el problema &lt;em&gt;sin pasar por MAP&lt;/em&gt;. Esta variable recibiría influencia de AER (con un retraso, porque los resultados de negocio tardan en manifestarse) y sería la que alimenta la &amp;quot;decepción de la gerencia&amp;quot; en R2, cerrando ese lazo de forma independiente del indicador cosmético.&lt;/p&gt;
+&lt;p&gt;Antes de trazar el diagrama, confirmame dos cosas:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;¿Aceptas mi reformulación de R1 como una &amp;quot;trampa de equilibrio bajo&amp;quot; (dos lazos: uno balanceador rápido MAP-presión, y una erosión lenta de CCETI que impide escapar) en lugar de un reforzador clásico de presión creciente?&lt;/li&gt;
+&lt;li&gt;¿Añadimos &lt;code&gt;Productividad_Organizacional_Real&lt;/code&gt; como quinto stock (con retraso respecto a AER) para cerrar R2, o prefieres que sea una variable auxiliar sin acumulación propia?&lt;/li&gt;
+&lt;/ol&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+			<message type="user_text" content='Socrates, tu análisis es impecable y captura con precisión el fenómeno que observamos en las Mipymes de Bucaramanga y el AMB. Confirmo tus dos puntos de la siguiente manera: 1. CONFIRMACIÓN DE R1 COMO "TRAMPA DE EQUILIBRIO BAJO" (ZONA DE FALSA SEGURIDAD): Acepto totalmente tu reformulación. En el estudio empírico de las Mipymes turísticas, el 60.4% percibe resultados positivos de las TIC, pero solo el 19% planifica anualmente. Cuando se impone un IT-BSC o un PETI formal, si el equipo de TI logra entregar el documento o pintar el tablero de verde (MAP alto), la gerencia experimenta una "falsa sensación de control" y relaja la vigilancia sobre TI. Sin embargo, esa relajación NO libera recursos para la Alineación Estratégica Real (AER), porque la Capacidad Creativa del Equipo de TI (CCETI) ya fue erosionada por la carga burocrática previa (CBC) y sigue atrapada manteniendo el indicador. Se crea exactamente un equilibrio patológico de baja calidad: MAP se estabiliza alto (éxito en el papel), AER se queda bajo (estancamiento en el negocio), y el propio indicador alto bloquea la señal de alarma gerencial. Es la trampa del "PETI guardado en el escritorio". 2. PRODUCTIVIDAD ORGANIZACIONAL REAL COMO QUINTO STOCK (CON INERCIA Y RETARDO): Sí, debemos configurarla como un STOCK de acumulación con inercia, no como una simple auxiliar. En el territorio real de las Mipymes, una mejora o caída en la alineación tecnológica (AER) no impacta la productividad del negocio de forma instantánea; existe un retardo de maduración y adopción cultural de 6 a 12 meses. Al modelar &apos;Productividad_Organizacional_Real&apos; como un stock con retardo, representamos la ceguera temporal de la alta dirección: la gerencia cree que la TI está "bajo control" porque MAP está alto y la productividad aún no se cae del todo (efecto del stock acumulado). Cuando la productividad real finalmente decae tras el retraso, la gerencia entra en pánico y reacciona exigiendo más auditorías y comités (S3 intrusivo), inyectando más burocracia (CBC) y cerrando el bucle vicioso R2. Con estas dos confirmaciones, tenemos los 5 stocks definidos (MAP, AER, CBC, CCETI y Productividad_Organizacional_Real). Procede a trazar el Diagrama de Bucle Causal (CLD) definitivo en el lienzo.' is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;He revisado el modelo tal como quedó construido en el lienzo (no lo que yo esperaba, sino lo que el generador realmente creó). Aquí está el reporte honesto:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lo que se construyó:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;8 variables, 11 relaciones causales — coinciden exactamente con la especificación que validamos juntos:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Presion_Gerencial_por_Metricas&lt;/li&gt;
+&lt;li&gt;Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico&lt;/li&gt;
+&lt;li&gt;Madurez_TI_Aparente_en_Papel (MAP)&lt;/li&gt;
+&lt;li&gt;Carga_Burocratica_y_Control_TI (CBC)&lt;/li&gt;
+&lt;li&gt;Capacidad_Creativa_Equipo_TI (CCETI)&lt;/li&gt;
+&lt;li&gt;Alineacion_Estrategica_Real (AER)&lt;/li&gt;
+&lt;li&gt;Productividad_Organizacional_Real (POR)&lt;/li&gt;
+&lt;li&gt;Brecha_Percibida_por_Gerencia&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Las 11 relaciones y sus polaridades corresponden fielmente a lo que acordamos: el bucle balanceador de auto-engaño (MAP → Presión, polaridad negativa), el enmascaramiento (MAP → Brecha, negativa), la erosión de CCETI vía CBC, y el cierre del ciclo de pánico gerencial vía Brecha → Presión (positiva).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Punto importante que debo señalarte, no asumir:&lt;/strong&gt; dado que esta sesión trabaja con un &lt;strong&gt;CLD puro&lt;/strong&gt; (Diagrama de Bucle Causal), el generador representó las 8 variables como nodos causales genéricos (&lt;code&gt;type: &amp;quot;variable&amp;quot;&lt;/code&gt;), sin la distinción formal de stock/flujo que discutimos conceptualmente (MAP, CBC, CCETI, AER y POR como acumuladores con inercia propia). Esto es coherente con la naturaleza de un CLD — que captura estructura y polaridad de causalidad, no niveles y tasas cuantificados — pero significa que la &amp;quot;inercia&amp;quot; y los &amp;quot;retardos&amp;quot; que acordamos (por ejemplo, el retardo de 6-12 meses entre AER y POR, o la lenta recuperación de CCETI) están representados aquí solo como &lt;strong&gt;relaciones causales etiquetadas conceptualmente&lt;/strong&gt;, no como comportamiento dinámico simulable. Si en algún momento quieres capturar cuantitativamente esas velocidades de acumulación distintas (CBC rápido vs. CCETI lento), eso requeriría pasar a un modelo de Stock y Flujo (SFD) — que está fuera del alcance de esta sesión salvo que decidamos abrir una nueva.&lt;/p&gt;
+&lt;p&gt;No se reportan errores ni advertencias de unidades en el modelo actual.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Antes de seguir&lt;/strong&gt;, quiero verificar contigo la estructura de los bucles con las herramientas de Loops That Matter para confirmar que efectivamente se formaron los tres mecanismos que discutimos (el equilibrio de auto-engaño, la erosión vía CBC-CCETI, y el pánico vía Brecha). ¿Quieres que llame a la identificación de bucles de retroalimentación (get_feedback_information) para revisar esto con Seldon, o prefieres primero inspeccionar visualmente el diagrama y darme tu propia lectura de los bucles que ves?&lt;/p&gt;
+" is_thinking="false" agent_name="Socrates"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Socrates"/>
+		</agentic_log>
+		<log>{This model was created or analyzed by a newer version of the software using an interactive agent:hOf3hh6DbIc/xCwat7bNkv60FNCZFAo4louLVAlq1OhD6OQLgKJptWOHuCuOcDi+ZAhR806NiZ0jHZXN/OfiBw==}
+</log>
+	</ai_information>
+	<sim_specs isee:sim_duration="1.5" isee:run_prefix="Run" isee:simulation_delay="0.125" isee:restore_on_start="false" method="Euler" time_units="Months" isee:instantaneous_flows="false" isee:ignore_module_errors="false" isee:strict_units="true" isee:loop_scores="true" isee:loop_exhaustive_allowed="1000">
+		<start>0</start>
+		<stop>12</stop>
+		<dt reciprocal="true">4</dt>
+	</sim_specs>
+	<isee:prefs saved_runs="5" keep="false" show_module_prefix="true" live_update_on_drag="true" show_restore_buttons="false" layer="cld" isee:design="Deluxe Prev-Next Blue Green Pastel" isee:design_custom="false" interface_scale_ui="true" interface_max_page_width="10000" interface_max_page_height="10000" interface_min_page_width="0" interface_min_page_height="0" rifp="true">
+		<isee:tag_styles>
+			<isee:tag_style tag="Interface"/>
+			<isee:tag_style tag="Output"/>
+			<isee:tag_style tag="Parameter"/>
+			<isee:tag_style tag="Policy"/>
+		</isee:tag_styles>
+	</isee:prefs>
+	<isee:multiplayer_settings include_chat="true" allow_observers="false" advance_time_increment="1" max_advance_time_in_ms="0" model_stops_when_players_drop="false" observer_start_page="home_page" enabled="false"/>
+	<isee:time_formats default_format="Builtin">
+		<isee:time_format name="Builtin" type="adaptive"/>
+	</isee:time_formats>
+	<isee:number_format_extenders/>
+	<default_format/>
+	<model_units/>
+	<model>
+		<variables>
+			<aux name="Presion Gerencial por Metricas" ai_state="C">
+				<eqn>NAN(Madurez_TI_Aparente_en_Papel,Brecha_Percibida_por_Gerencia)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Enfoque Esfuerzo TI Cumplimiento Cosmetico" ai_state="C">
+				<eqn>NAN(Presion_Gerencial_por_Metricas)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Madurez TI Aparente en Papel" ai_state="C">
+				<eqn>NAN(Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Carga Burocratica y Control TI" ai_state="C">
+				<eqn>NAN(Presion_Gerencial_por_Metricas)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Capacidad Creativa Equipo TI" ai_state="C">
+				<eqn>NAN(Carga_Burocratica_y_Control_TI)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Alineacion Estrategica Real" ai_state="C">
+				<eqn>NAN(Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico,Capacidad_Creativa_Equipo_TI)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Productividad Organizacional Real" ai_state="C">
+				<eqn>NAN(Alineacion_Estrategica_Real)</eqn>
+				<isee:delay_aux/>
+			</aux>
+			<aux name="Brecha Percibida por Gerencia" ai_state="C">
+				<eqn>NAN(Madurez_TI_Aparente_en_Papel,Productividad_Organizacional_Real)</eqn>
+				<isee:delay_aux/>
+			</aux>
+		</variables>
+		<views>
+			<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+				<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+				<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+				<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+					<isee:series_styles>
+						<isee:series_style color="blue" thickness="1"/>
+						<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF7F00" thickness="1"/>
+						<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF007F" thickness="1"/>
+						<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#C8C8C8" thickness="1"/>
+					</isee:series_styles>
+				</graph>
+				<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				<button color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595"/>
+				<isee:annotation color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595" popup_corner_radius="0" popup_background_color="#FFFECF"/>
+				<slider color="#0075FF" background="#E0E0E0" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" vertical="false" isee:fancy_appearance="false" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:stacked_container color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="0" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:dual_slider color="#66CC66" background="silver" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:sim_speed_slider color="black" background="white"/>
+				<isee:time_slider color="#E95F74" background="silver"/>
+				<isee:pie_input color="black" background="white" font_size="12pt" legend_position="bottom" isee:transparent="false"/>
+				<knob color="#66CC66" background="#E0E0E0" font_size="12pt" label_side="bottom" wrap_title="true"/>
+				<numeric_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<isee:dropdown_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<switch color="black" background="#E0E0E0" font_size="12pt" label_side="top" wrap_title="true" isee:appearance="switch" isee:on_color="green"/>
+				<options color="black" background="white" appearance="radio-buttons" arrangement="vertical"/>
+				<graphical_input color="black" background="#E0E0E0" font_size="12pt" isee:show_hover_tip="true"/>
+				<group_input color="black" background="#E0E0E0" font_size="12pt"/>
+				<lamp color="black" background="white" font_size="9pt"/>
+				<gauge color="black" background="white" font_size="9pt" needle_color="#F09F72" bar_color="#EEEEEE" bar_progress_color="black" appearance="radial" num_major_ticks="11" num_minor_ticks="1" show_numeric_value="true"/>
+				<isee:spatial_map color="black" background="white" font_size="12pt"/>
+				<isee:animation_object color="black" background="white" font_size="12pt"/>
+				<isee:navigation_widget color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="6" appearance="tabs" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:shape color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid" opacity="1" transparent_background="true" corner_radius="1"/>
+				<isee:selector color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:iframe color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid"/>
+				<isee:financial_table color="black" background="#E0E0E0" text_align="right" font_size="12pt" hide_border="false" auto_fit="true" first_column_width="250" other_column_width="100" header_font_style="normal" header_font_weight="bold" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="14pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+			</style>
+			<view isee:show_pages="false" background="white" isee:converter_size="name_only" page_width="768" page_height="588" isee:page_rows="2" isee:popup_graphs_are_comparative="true" isee:enable_non_negative_highlights="false" type="stock_flow">
+				<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+					<stock color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="45" height="35"/>
+					</stock>
+					<flow color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</flow>
+					<isee:placeholder color="#228B22" background="white" font_color="#228B22" font_size="9pt" label_side="bottom"/>
+					<module color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="55" height="45"/>
+					</module>
+					<aux color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="name_only"/>
+					</aux>
+					<group color="red" background="white" font_color="red" font_size="9pt"/>
+					<connector color="#FF007F" background="white" font_color="#FF007F" font_size="9pt" isee:thickness="1"/>
+					<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+					<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+					<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+					<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+						<isee:series_styles>
+							<isee:series_style color="blue" thickness="1"/>
+							<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF7F00" thickness="1"/>
+							<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF007F" thickness="1"/>
+							<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#C8C8C8" thickness="1"/>
+						</isee:series_styles>
+					</graph>
+					<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				</style>
+				<aux x="351.375" y="468" width="133.25" height="22" name="Presion Gerencial por Metricas"/>
+				<aux x="551.307" y="361.235" width="110.25" height="34" name="Enfoque Esfuerzo TI Cumplimiento Cosmetico"/>
+				<aux x="456.875" y="555" width="132.25" height="22" name="Madurez TI Aparente en Papel"/>
+				<aux x="182.8" y="314.987" width="131.25" height="22" name="Carga Burocratica y Control TI"/>
+				<aux x="250.875" y="206" width="130.25" height="22" name="Capacidad Creativa Equipo TI"/>
+				<aux x="408.94" y="269.539" width="120.25" height="22" name="Alineacion Estrategica Real"/>
+				<aux x="178.722" y="481.836" width="91.25" height="34" name="Productividad Organizacional Real"/>
+				<aux x="309.375" y="605" width="133.25" height="22" name="Brecha Percibida por Gerencia"/>
+				<connector uid="1" polarity="+" isee:polarity_placement="outside" angle="65.0018">
+					<isee:documentation>Reasoning:
+Una mayor presion de la alta direccion por cumplir metricas desvia la atencion y el esfuerzo del equipo hacia la creacion de entregables cosmeticos.
+
+Polarity Reasoning: 
+A mayor presion gerencial por metricas, mayor es el enfoque del esfuerzo de TI en el cumplimiento cosmetico.</isee:documentation>
+					<isee:reasoning>Una mayor presion de la alta direccion por cumplir metricas desvia la atencion y el esfuerzo del equipo hacia la creacion de entregables cosmeticos.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor presion gerencial por metricas, mayor es el enfoque del esfuerzo de TI en el cumplimiento cosmetico.</isee:polarity_reasoning>
+					<from>Presion_Gerencial_por_Metricas</from>
+					<to>Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico</to>
+				</connector>
+				<connector uid="2" polarity="+" isee:polarity_placement="outside" angle="266.042">
+					<isee:documentation>Reasoning:
+El esfuerzo dedicado a pintar de verde el tablero de control eleva los indicadores de cumplimiento formal.
+
+Polarity Reasoning: 
+A mayor enfoque en el cumplimiento cosmetico, mayor sera la madurez de TI aparente reportada en papel.</isee:documentation>
+					<isee:reasoning>El esfuerzo dedicado a pintar de verde el tablero de control eleva los indicadores de cumplimiento formal.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor enfoque en el cumplimiento cosmetico, mayor sera la madurez de TI aparente reportada en papel.</isee:polarity_reasoning>
+					<from>Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico</from>
+					<to>Madurez_TI_Aparente_en_Papel</to>
+				</connector>
+				<connector uid="3" polarity="-" isee:polarity_placement="outside" angle="160.356">
+					<isee:documentation>Reasoning:
+Un nivel alto de madurez reportado formalmente genera una falsa sensacion de control en la gerencia, haciendo que se relaje la presion sobre TI.
+
+Polarity Reasoning: 
+A mayor madurez aparente en papel, menor es la presion gerencial por metricas debido al apaciguamiento por indicadores positivos.</isee:documentation>
+					<isee:reasoning>Un nivel alto de madurez reportado formalmente genera una falsa sensacion de control en la gerencia, haciendo que se relaje la presion sobre TI.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor madurez aparente en papel, menor es la presion gerencial por metricas debido al apaciguamiento por indicadores positivos.</isee:polarity_reasoning>
+					<from>Madurez_TI_Aparente_en_Papel</from>
+					<to>Presion_Gerencial_por_Metricas</to>
+				</connector>
+				<connector uid="4" polarity="-" isee:polarity_placement="outside" angle="235.696">
+					<isee:documentation>Reasoning:
+El exito aparente exhibido en los informes de gestion oculta la brecha real entre las necesidades del negocio y los resultados de TI.
+
+Polarity Reasoning: 
+A mayor madurez aparente en papel, menor es la brecha percibida por la gerencia debido al efecto de enmascaramiento.</isee:documentation>
+					<isee:reasoning>El exito aparente exhibido en los informes de gestion oculta la brecha real entre las necesidades del negocio y los resultados de TI.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor madurez aparente en papel, menor es la brecha percibida por la gerencia debido al efecto de enmascaramiento.</isee:polarity_reasoning>
+					<from>Madurez_TI_Aparente_en_Papel</from>
+					<to>Brecha_Percibida_por_Gerencia</to>
+				</connector>
+				<connector uid="5" polarity="+" isee:polarity_placement="outside" angle="157.939">
+					<isee:documentation>Reasoning:
+La exigencia gerencial de mayor control e indicadores incrementa los comites, auditorias y tramites administrativos.
+
+Polarity Reasoning: 
+A mayor presion gerencial por metricas, mayor es la carga burocratica y de control impuesta sobre el area de TI.</isee:documentation>
+					<isee:reasoning>La exigencia gerencial de mayor control e indicadores incrementa los comites, auditorias y tramites administrativos.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor presion gerencial por metricas, mayor es la carga burocratica y de control impuesta sobre el area de TI.</isee:polarity_reasoning>
+					<from>Presion_Gerencial_por_Metricas</from>
+					<to>Carga_Burocratica_y_Control_TI</to>
+				</connector>
+				<connector uid="6" polarity="-" isee:polarity_placement="outside" angle="78.2001">
+					<isee:documentation>Reasoning:
+El exceso de procesos burocraticos consume tiempo operativo y desmotiva al personal de TI, mermando su potencial de innovacion.
+
+Polarity Reasoning: 
+A mayor carga burocratica y de control, menor es la capacidad creativa disponible en el equipo de TI.</isee:documentation>
+					<isee:reasoning>El exceso de procesos burocraticos consume tiempo operativo y desmotiva al personal de TI, mermando su potencial de innovacion.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor carga burocratica y de control, menor es la capacidad creativa disponible en el equipo de TI.</isee:polarity_reasoning>
+					<from>Carga_Burocratica_y_Control_TI</from>
+					<to>Capacidad_Creativa_Equipo_TI</to>
+				</connector>
+				<connector uid="7" polarity="-" isee:polarity_placement="outside" angle="124.579">
+					<isee:documentation>Reasoning:
+El tiempo y recursos gastados en justificar indicadores no se invierten en resolver los problemas estrategicos del negocio.
+
+Polarity Reasoning: 
+A mayor enfoque en cumplimiento cosmetico, menor es la alineacion estrategica real lograda.</isee:documentation>
+					<isee:reasoning>El tiempo y recursos gastados en justificar indicadores no se invierten en resolver los problemas estrategicos del negocio.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor enfoque en cumplimiento cosmetico, menor es la alineacion estrategica real lograda.</isee:polarity_reasoning>
+					<from>Enfoque_Esfuerzo_TI_Cumplimiento_Cosmetico</from>
+					<to>Alineacion_Estrategica_Real</to>
+				</connector>
+				<connector uid="8" polarity="+" isee:polarity_placement="outside" angle="357.456">
+					<isee:documentation>Reasoning:
+Una alta capacidad creativa permite al equipo proponer e implementar soluciones innovadoras verdaderamente alineadas con los objetivos de la empresa.
+
+Polarity Reasoning: 
+A mayor capacidad creativa del equipo, mayor es la alineacion estrategica real.</isee:documentation>
+					<isee:reasoning>Una alta capacidad creativa permite al equipo proponer e implementar soluciones innovadoras verdaderamente alineadas con los objetivos de la empresa.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor capacidad creativa del equipo, mayor es la alineacion estrategica real.</isee:polarity_reasoning>
+					<from>Capacidad_Creativa_Equipo_TI</from>
+					<to>Alineacion_Estrategica_Real</to>
+				</connector>
+				<connector uid="9" polarity="+" isee:polarity_placement="outside" angle="194.83">
+					<isee:documentation>Reasoning:
+Cuando la tecnologia potencia adecuadamente los procesos core del negocio, la productividad general de la organizacion se incrementa.
+
+Polarity Reasoning: 
+A mayor alineacion estrategica real, mayor sera la productividad organizacional real tras el retardo de maduracion.</isee:documentation>
+					<isee:reasoning>Cuando la tecnologia potencia adecuadamente los procesos core del negocio, la productividad general de la organizacion se incrementa.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor alineacion estrategica real, mayor sera la productividad organizacional real tras el retardo de maduracion.</isee:polarity_reasoning>
+					<from>Alineacion_Estrategica_Real</from>
+					<to>Productividad_Organizacional_Real</to>
+				</connector>
+				<connector uid="10" polarity="-" isee:polarity_placement="outside" angle="302.311">
+					<isee:documentation>Reasoning:
+Los buenos resultados reales de productividad reducen cualquier preocupacion o brecha percibida por la direccion.
+
+Polarity Reasoning: 
+A menor productividad organizacional real, mayor sera la brecha percibida por la gerencia cuando los resultados mediocres se hacen evidentes.</isee:documentation>
+					<isee:reasoning>Los buenos resultados reales de productividad reducen cualquier preocupacion o brecha percibida por la direccion.</isee:reasoning>
+					<isee:polarity_reasoning>A menor productividad organizacional real, mayor sera la brecha percibida por la gerencia cuando los resultados mediocres se hacen evidentes.</isee:polarity_reasoning>
+					<from>Productividad_Organizacional_Real</from>
+					<to>Brecha_Percibida_por_Gerencia</to>
+				</connector>
+				<connector uid="11" polarity="+" isee:polarity_placement="outside" angle="92.9561">
+					<isee:documentation>Reasoning:
+Al notar una discrepancia o fallo en los resultados organizacionales, la gerencia reacciona incrementando la exigencia y control sobre el area de TI.
+
+Polarity Reasoning: 
+A mayor brecha percibida por la gerencia, mayor es la presion gerencial por exigir metricas y controles.</isee:documentation>
+					<isee:reasoning>Al notar una discrepancia o fallo en los resultados organizacionales, la gerencia reacciona incrementando la exigencia y control sobre el area de TI.</isee:reasoning>
+					<isee:polarity_reasoning>A mayor brecha percibida por la gerencia, mayor es la presion gerencial por exigir metricas y controles.</isee:polarity_reasoning>
+					<from>Brecha_Percibida_por_Gerencia</from>
+					<to>Presion_Gerencial_por_Metricas</to>
+				</connector>
+			</view>
+		</views>
+	</model>
+</xmile>
+
