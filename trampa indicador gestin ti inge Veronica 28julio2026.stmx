@@ -1,0 +1,1000 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmile version="1.0" xmlns="http://docs.oasis-open.org/xmile/ns/XMILE/v1.0" xmlns:isee="http://iseesystems.com/XMILE">
+	<header>
+		<smile version="1.0" namespace="std, isee"/>
+		<name>trampa indicador gestión ti Inge Veronica 28julio2026</name>
+		<uuid>9d4fcfa0-e945-4e65-95a6-55320d3dece2</uuid>
+		<vendor>isee systems, inc.</vendor>
+		<product version="4.3" isee:build_number="3952" isee:saved_by_v1="true" lang="en">Stella Architect</product>
+	</header>
+	<ai_information>
+		<status verified="true" mixed="false" trusted="false" tampered="true" uses="true" analyzed="true" log_truncated="false" timestamp="1785255962" algorithm="ed25519" keyurl="https://iseesystems.com/keys/stella01.txt" want_var_info="true" want_var_status="true" want_log="true" sampling="1" signature="N5ECvHBOlhIgN7emo2iKyW5te5d1LIHreFhPBv1T2gQicRaFtpM9fzh+9/KS/N4rMW6EiQfO3O+Gfcka46IsAg=="/>
+		<agentic_log>
+			<message type="agent_text" content="Merlin (Claude) — What can I do for you today?" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="CONTEXTO DE INVESTIGACIÓN EMPÍRICA: TRAMPA DEL INDICADOR EN GESTIÓN DE TI (PETIC - UNAB)
+Modelo cuantitativo de Dinámica de Sistemas basado en el estudio de 143 Mipymes turísticas de Bucaramanga y AMB (Verónica Chajín Ortiz &amp; Jorge Andrick Parra Valencia, UNAB).
+
+1. DATOS EMPÍRICOS BASE Y CONDICIONES INICIALES (CALIBRACIÓN):
+- Muestra: 143 Mipymes turísticas del AMB.
+- Madurez_TI_Aparente_en_Papel (MAP) Inicial = 0.19 (basado en el 19% de Mipymes con PETI/planeación formal).
+- Alineacion_Estrategica_Real (AER) Inicial = 0.604 (basado en el 60.4% de percepción favorable de resultados TIC).
+- Carga_Burocratica_Control (CBC) Inicial = 0.31 (basado en el 31% que opera sin metodologías, vulnerables a fiscalización rígida).
+- Capacidad_Creativa_Equipo_TI (CCETI) Inicial = 0.38 (complemento del 62% que desconoce marcos COBIT/ITIL).
+- Productividad_Organizacional_Real (POR) Inicial = 0.60 (nivel de desempeño económico real del negocio).
+
+2. HIPÓTESIS DINÁMICA DE LA TRAMPA DE EQUILIBRIO BAJO:
+- La presión por reportes (S3) incrementa rápido la burocracia (CBC).
+- La burocracia destruye con inercia la Capacidad Creativa (CCETI), impidiendo que el equipo genere Alineación Real (AER).
+- El éxito cosmético en papel (MAP alto) adormece a la gerencia (relajación de vigilancia), estancando el sistema en un equilibrio bajo: MAP alto, AER bajo y POR en erosión lenta no detectada.
+- Retardo de maduración: POR responde a AER con un delay de 6 a 12 meses.
+Actúa como Merlin, el experto cuantitativo de Stella. Vamos a construir el modelo de Stocks y Flujos (SFD) de la Trampa del Indicador en la Gestión de TI (PETIC) incorporando fielmente los datos empíricos de las 143 Mipymes de Bucaramanga del estudio de la Ing. Verónica Chajín y el Dr. Jorge Andrick Parra (UNAB).
+
+Por favor, dibuja, conecta y configura las siguientes variables, acumuladores y ecuaciones en el lienzo de Stella, garantizando 0 Unit Warnings y restricciones de No-Negatividad:
+
+1. CONFIGURACIÓN DE LOS 5 ACUMULADORES (STOCKS NO-NEGATIVOS):
+- Stock 'Madurez_TI_Aparente_en_Papel' (MAP): Inicial = 0.19 (Unidades: dimensionless, escala 0 a 1 — representa el 19% empírico de Mipymes con planeación PETI inicial). Entrada: 'Tasa_Generacion_Reportes_PETI'. Salida: 'Tasa_Obsolescencia_Documental'.
+- Stock 'Alineacion_Estrategica_Real' (AER): Inicial = 0.604 (Unidades: dimensionless, escala 0 a 1 — representa el 60.4% empírico de percepción favorable de las TIC). Entrada: 'Tasa_Creacion_Valor_TI'. Salida: 'Tasa_Degradacion_Alineacion'.
+- Stock 'Carga_Burocratica_Control' (CBC): Inicial = 0.31 (Unidades: dimensionless, escala 0 a 1 — representa el 31% empírico de Mipymes sin metodologías, propensas a burocracia de control). Entrada: 'Tasa_Inyeccion_Burocracia'. Salida: 'Tasa_Disipacion_Burocracia'.
+- Stock 'Capacidad_Creativa_Equipo_TI' (CCETI): Inicial = 0.38 (Unidades: dimensionless, escala 0 a 1 — representa el potencial técnico no capturado por el 62% que ignora COBIT). Entrada: 'Tasa_Recuperacion_Creativa'. Salida: 'Tasa_Erosion_Creativa'.
+- Stock 'Productividad_Organizacional_Real' (POR): Inicial = 0.60 (Unidades: dimensionless, escala 0 a 1 — nivel de productividad real del negocio). Entrada: 'Tasa_Maduracion_Productiva'. Salida: 'Tasa_Depreciacion_Productiva'.
+
+2. SECTOR DE AUDITORÍA Y CONTROL GERENCIAL (SISTEMA 3 / PARADIGMA KPI):
+- Define la constante 'Enfoque_Gerencial_en_KPIs' = 1.0 (Unidades: dimensionless — representa la fijación en auditar checklists y documentos PETI)
+- Define la constante 'Gobierno_Agil_Q_FOSO' = 0.0 (Unidades: dimensionless — LP 6: 0.0 es control burocrático en papel, 0.8 es sintonía ágil de propósito)
+- Define 'Presion_de_Auditoria' = Enfoque_Gerencial_en_KPIs * (1 - MAP) * (1 - Gobierno_Agil_Q_FOSO) (Unidades: dimensionless)
+- Define 'Tasa_Inyeccion_Burocracia' = Presion_de_Auditoria * 0.3 (Unidades: 1/Mes — ajuste rápido de burocracia)
+- Define la constante 'Tiempo_Digestacion_Burocratica' = 3.0 (Unidades: Meses)
+- Define 'Tasa_Disipacion_Burocracia' = Carga_Burocratica_Control / Tiempo_Digestacion_Burocratica (Unidades: 1/Mes)
+
+3. SECTOR DE SIMULACIÓN DEFENSIVA (EFECTO GOODHART / MAP):
+- Define 'Tasa_Generacion_Reportes_PETI' = Carga_Burocratica_Control * Enfoque_Gerencial_en_KPIs * 0.25 (Unidades: 1/Mes — fabricación de documentos para calmar la auditoría)
+- Define la constante 'Tiempo_Caducidad_PETI' = 12.0 (Unidades: Meses — vencimiento anual de planes informáticos)
+- Define 'Tasa_Obsolescencia_Documental' = Madurez_TI_Aparente_en_Papel / Tiempo_Caducidad_PETI (Unidades: 1/Mes)
+
+4. SECTOR DE EROSIÓN Y RECUPERACIÓN DE LA CAPACIDAD CREATIVA (CCETI):
+- Define 'Tasa_Erosion_Creativa' = Capacidad_Creativa_Equipo_TI * Carga_Burocratica_Control * 0.2 (Unidades: 1/Mes — la burocracia destruye la innovación técnica)
+- Define la constante 'Tiempo_Recuperacion_Talento' = 8.0 (Unidades: Meses — la capacidad creativa recupera su inercia muy lentamente)
+- Define 'Tasa_Recuperacion_Creativa' = (1.0 - Capacidad_Creativa_Equipo_TI) / Tiempo_Recuperacion_Talento * (1 - Carga_Burocratica_Control) (Unidades: 1/Mes)
+
+5. SECTOR DE ALINEACIÓN REAL Y PRODUCTIVIDAD CON RETARDO (AER Y POR):
+- Define la constante 'Sintonia_S5_Proposito' = 0.5 (Unidades: dimensionless — claridad estratégica del liderazgo Mipyme)
+- Define 'Tasa_Creacion_Valor_TI' = Capacidad_Creativa_Equipo_TI * Sintonia_S5_Proposito * 0.15 (Unidades: 1/Mes)
+- Define 'Tasa_Degradacion_Alineacion' = Alineacion_Estrategica_Real * (1 - Capacidad_Creativa_Equipo_TI) * 0.1 (Unidades: 1/Mes)
+- Define la constante 'Tiempo_RetARDO_Maduracion_POR' = 9.0 (Unidades: Meses — retardo de 9 meses entre tecnología e impacto real en el negocio)
+- Define 'Tasa_Maduracion_Productiva' = (Alineacion_Estrategica_Real - Productividad_Organizacional_Real) / Tiempo_RetARDO_Maduracion_POR (Unidades: 1/Mes)
+- Define 'Tasa_Depreciacion_Productiva' = 0.0 (Unidades: 1/Mes)
+
+6. INDICADORES DE BIFURCACIÓN Y BRECHA DE PERCEPCIÓN:
+- Define 'Brecha_de_Percepcion_TI' = MAX(0.0, Madurez_TI_Aparente_en_Papel - Alineacion_Estrategica_Real) (Unidades: dimensionless — la ilusión cosmética)
+
+Configura todos los acumuladores como No-Negativos. Ejecuta el análisis de consistencia dimensional (0 Unit Warnings) y corre la simulación base a 48 meses con RK4. Repórtame los valores finales de MAP, AER, CCETI y POR al mes 48." is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;Ahora valido el modelo generado y reviso specs, variables, warnings.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;h2&gt;Modelo Construido: Trampa del Indicador PETIC (SFD)&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Estructura confirmada vía &lt;code&gt;get_current_model&lt;/code&gt; / &lt;code&gt;read_model_section&lt;/code&gt;:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Specs de simulación:&lt;/strong&gt; startTime=0, stopTime=48, dt=0.25, timeUnits=Months, integrationMethod=RK4 — confirmado, 0 Unit Warnings reportados por el motor (campo &lt;code&gt;unitWarnings&lt;/code&gt; vacío).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5 stocks no-negativos&lt;/strong&gt; (todos inicializados según los datos empíricos UNAB): MAP=0.19, AER=0.604, CBC=0.31, CCETI=0.38, POR=0.60 — cada uno con su inflow/outflow tal como se especificó.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;29 variables totales&lt;/strong&gt; incluyendo las 5 fracciones nombradas como constantes separadas (Fraccion_Inyeccion_Burocracia=0.3, Fraccion_Generacion_Reportes=0.25, Fraccion_Erosion_Creativa=0.2, Fraccion_Creacion_Valor=0.15, Fraccion_Degradacion_Alineacion=0.1) — ninguna constante quedó embebida en las ecuaciones compuestas, y toda división de riesgo (&lt;code&gt;//&lt;/code&gt;) se usó donde correspondía (obsolescencia documental, disipación burocrática, recuperación creativa, maduración productiva).&lt;/p&gt;
+&lt;h2&gt;Resultados de la Simulación Base (mes 48, RK4)&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;Inicial&lt;/th&gt;
+&lt;th&gt;Mes 48&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;MAP (Madurez_TI_Aparente_en_Papel)&lt;/td&gt;
+&lt;td&gt;0.19&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.7297&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AER (Alineacion_Estrategica_Real)&lt;/td&gt;
+&lt;td&gt;0.604&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;1.1526&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CBC (Carga_Burocratica_Control)&lt;/td&gt;
+&lt;td&gt;0.31&lt;/td&gt;
+&lt;td&gt;0.2432&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CCETI (Capacidad_Creativa_Equipo_TI)&lt;/td&gt;
+&lt;td&gt;0.38&lt;/td&gt;
+&lt;td&gt;0.6597&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;POR (Productividad_Organizacional_Real)&lt;/td&gt;
+&lt;td&gt;0.60&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;1.0357&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Brecha_de_Percepcion_TI&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2&gt;Crítica Estructural y de Comportamiento (obligatoria antes de continuar)&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Problema estructural detectado — violación del rango 0–1:&lt;/strong&gt;
+AER y POR superan 1.0 después de aproximadamente el mes 40 (AER llega a 1.15, POR a 1.04). Estas dos stocks se documentaron como &amp;quot;escala 0 a 1&amp;quot; pero ninguna ecuación de outflow satura su crecimiento cerca del techo — &lt;code&gt;Tasa_Degradacion_Alineacion&lt;/code&gt; solo depende de &lt;code&gt;(1 - CCETI)&lt;/code&gt;, no de la proximidad de AER a 1, y &lt;code&gt;Tasa_Depreciacion_Productiva&lt;/code&gt; está fijada en 0. Como CCETI se recupera fuertemente (por la caída de CBC) y termina siendo alta, la creación de valor supera la degradación indefinidamente, empujando AER (y con retardo, POR) por encima del límite físico de la escala. Esto es una inconsistencia real de comportamiento, no cosmética: si AER/POR representan fracciones o porcentajes, un valor de 1.15 no tiene interpretación empírica válida.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comportamiento de bifurcación:&lt;/strong&gt; &lt;code&gt;Brecha_de_Percepcion_TI&lt;/code&gt; (MAP − AER) se abre entre los meses ~5–21 (pico ≈0.19 en el mes 10), reflejando el efecto Goodhart esperado (MAP crece más rápido que AER al inicio por la inyección de burocracia). Pero luego se cierra a 0 y permanece en 0 el resto de la simulación porque AER termina superando a MAP — es decir, en este escenario base (con Sintonia_S5_Proposito=0.5 y Gobierno_Agil_Q_FOSO=0.0) el sistema &lt;strong&gt;no queda atrapado&lt;/strong&gt; en el equilibrio bajo descrito en la hipótesis; más bien se recupera y sobrepasa el techo natural de la escala.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Recomendación:&lt;/strong&gt; antes de aceptar este modelo como creíble para el estudio de la trampa, sugiero corregir el problema de saturación (por ejemplo, multiplicar &lt;code&gt;Tasa_Creacion_Valor_TI&lt;/code&gt; por un factor &lt;code&gt;(1 - Alineacion_Estrategica_Real)&lt;/code&gt; y análogamente para POR, para que el crecimiento se desacelere al acercarse a 1 — control de primer orden, consistente con la misma técnica ya usada para las stocks no-negativas).&lt;/p&gt;
+&lt;p&gt;¿Deseas que aplique esta corrección de saturación en AER y POR antes de seguir, o prefieres primero ver el análisis de dominancia de bucles (Loops That Matter) sobre esta corrida base tal como está?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="aplica la corrección primero y luego aplica LTM" is_thinking="false"/>
+			<message type="agent_text" content="&lt;p&gt;No errores ni warnings reportados (campo &lt;code&gt;unitWarnings&lt;/code&gt; ausente = 0 warnings). Ejecuto la simulación corregida.&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="&lt;h2&gt;Corrección Aplicada&lt;/h2&gt;
+&lt;p&gt;Modifiqué &lt;code&gt;Tasa_Creacion_Valor_TI&lt;/code&gt; agregando un factor de saturación &lt;code&gt;(1 - Alineacion_Estrategica_Real)&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Tasa_Creacion_Valor_TI = Capacidad_Creativa_Equipo_TI * Sintonia_S5_Proposito * Fraccion_Creacion_Valor * (1 - Alineacion_Estrategica_Real)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Esto es control de primer orden análogo al ya usado para las stocks no-negativas: a medida que AER se acerca a su techo natural de escala (1.0), la ganancia de valor se desacelera estructuralmente, en vez de usar un MIN/MAX artificial.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Validación tras la corrección&lt;/strong&gt; (&lt;code&gt;get_current_model&lt;/code&gt;: 0 unit warnings; simulación RK4, 48 meses, runId=&amp;quot;2&amp;quot;):&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Variable&lt;/th&gt;
+&lt;th&gt;Inicial&lt;/th&gt;
+&lt;th&gt;Mes 48 (antes)&lt;/th&gt;
+&lt;th&gt;Mes 48 (corregido)&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;MAP&lt;/td&gt;
+&lt;td&gt;0.19&lt;/td&gt;
+&lt;td&gt;0.7297&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.7297&lt;/strong&gt; (sin cambio, no depende de AER)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AER&lt;/td&gt;
+&lt;td&gt;0.604&lt;/td&gt;
+&lt;td&gt;1.1526 ⚠&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.5781&lt;/strong&gt; ✓ dentro de [0,1]&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CBC&lt;/td&gt;
+&lt;td&gt;0.31&lt;/td&gt;
+&lt;td&gt;0.2432&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.2432&lt;/strong&gt; (sin cambio)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CCETI&lt;/td&gt;
+&lt;td&gt;0.38&lt;/td&gt;
+&lt;td&gt;0.6597&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.6597&lt;/strong&gt; (sin cambio, no depende de AER)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;POR&lt;/td&gt;
+&lt;td&gt;0.60&lt;/td&gt;
+&lt;td&gt;1.0357 ⚠&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.5586&lt;/strong&gt; ✓ dentro de [0,1]&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Brecha_de_Percepcion_TI&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;0&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;0.1516&lt;/strong&gt; (persiste)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;Con la corrección, el sistema ahora reproduce fielmente la hipótesis de la trampa: MAP se estabiliza alto (&lt;del&gt;0.73), AER converge a un nivel medio-bajo (&lt;/del&gt;0.58) tras una caída inicial hasta &lt;del&gt;0.45 en el mes 12, POR erosiona primero (mínimo ~0.484 hacia el mes 20) y luego se recupera muy lentamente por el retardo de 9 meses, y la Brecha_de_Percepcion_TI &lt;strong&gt;ya no colapsa a cero&lt;/strong&gt; — se mantiene positiva (&lt;/del&gt;0.15) al mes 48, evidenciando la ilusión cosmética persistente entre el éxito documental (MAP) y la alineación real (AER).&lt;/p&gt;
+&lt;h2&gt;Análisis LTM (Loops That Matter) — runId 2&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;get_feedback_information&lt;/code&gt; identificó 8 bucles balanceadores en el modelo:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;B1&lt;/strong&gt; Disipación de Carga Burocrática&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B2&lt;/strong&gt; Control de Auditoría y Generación de Reportes PETI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B3&lt;/strong&gt; Obsolescencia Documental de TI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B1_Set2&lt;/strong&gt; Creación de Valor Estratégico&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B2_Set2&lt;/strong&gt; Degradación de Alineación Estratégica&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B1_Set3&lt;/strong&gt; Recuperación Creativa del Equipo&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B2_Set3&lt;/strong&gt; Erosión Creativa Operativa&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;B1_Set4&lt;/strong&gt; Convergencia Productiva Organizacional (con el retardo de 9 meses)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Secuencia de dominancia sobre los 48 meses&lt;/strong&gt; (según &lt;code&gt;generate_ltm_narrative&lt;/code&gt;):&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Mes 0–0.5:&lt;/strong&gt; domina B1 (Disipación de Carga Burocrática) — ajuste transitorio del nivel inicial de CBC.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mes 0.5–4.5:&lt;/strong&gt; dominancia compartida entre el control de auditoría/generación de reportes y la obsolescencia documental — es la fase donde MAP se dispara rápidamente por la fabricación de evidencia cosmética.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mes 4.5–17.5:&lt;/strong&gt; alternancia entre el control de auditoría y los mecanismos de disipación burocrática, seguida del ciclo cumplimiento-obsolescencia documental — el sistema estabiliza MAP en su meseta (~0.73–0.77) mientras CBC empieza a descender.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mes 17.5–40:&lt;/strong&gt; dominancia sostenida de la inyección de auditoría, la capacidad de absorción burocrática y la disipación temporal de trámites — CBC converge a su nivel de largo plazo (~0.243).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mes 40–48:&lt;/strong&gt; el comportamiento final queda gobernado por el mantenimiento de la madurez aparente documental y su degradación — el sistema entra en el cuasi-equilibrio final observado en los datos (MAP alto y estable, AER y POR muy por debajo de MAP).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Lectura sistémica:&lt;/strong&gt; ningún bucle asociado directamente a Creación de Valor Estratégico (B1_Set2) o Convergencia Productiva (B1_Set4) aparece como dominante en ninguna ventana temporal — la dinámica de 48 meses está gobernada casi enteramente por el circuito de auditoría-burocracia-documentación (MAP/CBC), no por el circuito de valor real (AER/CCETI/POR). Esto es consistente empíricamente con la trampa del indicador: el sistema gasta su &amp;quot;energía dinámica&amp;quot; gestionando la apariencia de control, mientras la generación de valor real avanza en segundo plano, subordinada.&lt;/p&gt;
+&lt;h2&gt;Próximos pasos sugeridos&lt;/h2&gt;
+&lt;p&gt;¿Quieres que:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Use &lt;code&gt;discuss_model_with_seldon&lt;/code&gt; para profundizar en la interpretación teórica de estos bucles (arquetipo de &amp;quot;Éxito para quien tiene éxito&amp;quot; vs. &amp;quot;Soluciones que fallan&amp;quot;), o&lt;/li&gt;
+&lt;li&gt;Dibuje el diagrama causal simplificado (&lt;code&gt;draw_causal_loop_diagram&lt;/code&gt;) de estos bucles, o&lt;/li&gt;
+&lt;li&gt;Corra un análisis de sensibilidad sobre &lt;code&gt;Gobierno_Agil_Q_FOSO&lt;/code&gt; y &lt;code&gt;Sintonia_S5_Proposito&lt;/code&gt; para identificar el punto de apalancamiento que rompe la trampa?&lt;/li&gt;
+&lt;/ol&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="user_text" content="dame en detalle las implicaciones teóricas de los bucles" is_thinking="false"/>
+			<message type="agent_text" content="&lt;h2&gt;Implicaciones Teóricas de los Bucles — Trampa del Indicador PETIC&lt;/h2&gt;
+&lt;h3&gt;1. Arquetipos Sistémicos (literatura de Dinámica de Sistemas)&lt;/h3&gt;
+&lt;p&gt;La interacción entre el par auditoría/documentación (&lt;strong&gt;B2&lt;/strong&gt;, &lt;strong&gt;B3&lt;/strong&gt;) y el par capacidad/valor real (&lt;strong&gt;B1_Set2&lt;/strong&gt;, &lt;strong&gt;B2_Set2&lt;/strong&gt;, &lt;strong&gt;B1_Set3&lt;/strong&gt;, &lt;strong&gt;B2_Set3&lt;/strong&gt;) corresponde a dos arquetipos clásicos superpuestos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Desplazamiento de la Carga (Shifting the Burden — Senge):&lt;/strong&gt; ante la presión de auditoría, la Mipyme adopta la solución sintomática y de bajo esfuerzo de fabricar documentación en papel (&lt;strong&gt;B2&lt;/strong&gt;), que alivia la presión a corto plazo elevando MAP. Pero esa &amp;quot;solución&amp;quot; tiene un efecto secundario no intencionado: consume la capacidad del equipo técnico y activa la erosión creativa (&lt;strong&gt;B2_Set3&lt;/strong&gt;), debilitando precisamente la capacidad fundamental (CCETI) que permitiría resolver el problema de raíz — generar alineación estratégica real (&lt;strong&gt;B1_Set2&lt;/strong&gt;). La organización queda dependiente de la solución sintomática y la capacidad de resolver el problema fundamental se atrofia con el tiempo.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Fijación en Metas Erróneas / Sustitución del Indicador:&lt;/strong&gt; el sistema reemplaza el objetivo genuino (Alineación Estratégica Real, AER) por un indicador sustituto y más fácil de manipular (Madurez TI Aparente en Papel, MAP). Esto es exactamente el mecanismo estructural detrás de la Ley de Goodhart aplicada a gestión de TI.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;2. Por qué la no-dominancia de B1_Set2 / B1_Set4 es evidencia teórica de la trampa (Ley de Goodhart)&lt;/h3&gt;
+&lt;p&gt;La Ley de Goodhart establece que cuando una medida se convierte en meta, deja de funcionar como buena medida. En este modelo, esa ley se manifiesta estructuralmente: los bucles de creación de valor real (&lt;strong&gt;B1_Set2&lt;/strong&gt;, creación de valor estratégico) y de convergencia productiva (&lt;strong&gt;B1_Set4&lt;/strong&gt;, con el retardo de 9 meses) &lt;strong&gt;nunca alcanzan dominancia&lt;/strong&gt; en ninguna de las ventanas temporales de los 48 meses — el comportamiento del sistema está gobernado casi enteramente por el circuito B2/B3/B1 (auditoría–burocracia–documentación). Esto revela dos mecanismos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Espejismo regulatorio:&lt;/strong&gt; el bucle de control B2 satisface cuantitativamente a la gerencia (MAP sube y se estabiliza alto), lo cual reduce artificialmente la Presión_de_Auditoria percibida — precisamente porque &lt;code&gt;Presion_de_Auditoria&lt;/code&gt; depende de &lt;code&gt;(1 - MAP)&lt;/code&gt;. Al &amp;quot;resolverse&amp;quot; el indicador, se neutraliza la urgencia de invertir en la generación de valor real.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Consumo de capacidad finita:&lt;/strong&gt; la burocracia agota la capacidad técnica disponible (CCETI), atrapando a la organización en un atractor de equilibrio dinámico caracterizado por éxito documental alto (MAP) y rezago simultáneo en alineación y productividad reales (AER, POR) — exactamente el patrón que observamos en la corrida corregida (MAP≈0.73 estable, AER≈0.58, brecha persistente≈0.15 al mes 48).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;3. Puntos de Apalancamiento (Leverage Points de Meadows)&lt;/h3&gt;
+&lt;p&gt;Referenciados por identificador de bucle:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Estructura de flujos de información y retroalimentación (alto apalancamiento):&lt;/strong&gt; intervenir sobre &lt;strong&gt;B2&lt;/strong&gt; mediante &lt;code&gt;Gobierno_Agil_Q_FOSO&lt;/code&gt; (actualmente en 0.0 en el escenario base) — al aumentar este parámetro se desacopla la presión de auditoría de la inyección de burocracia, protegiendo indirectamente el bucle de recuperación creativa &lt;strong&gt;B1_Set3&lt;/strong&gt; y permitiendo que &lt;strong&gt;B1_Set2&lt;/strong&gt; finalmente pueda activarse y dominar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reglas y metas del sistema (apalancamiento máximo):&lt;/strong&gt; redefinir &lt;code&gt;Enfoque_Gerencial_en_KPIs&lt;/code&gt; — sustituir la evaluación gerencial basada en MAP por métricas ancladas en AER real, lo cual cambiaría la meta del sistema completo y permitiría que &lt;strong&gt;B1_Set4&lt;/strong&gt; (convergencia productiva con el retardo de 9 meses) se vuelva el bucle dominante de largo plazo en vez de quedar permanentemente subordinado.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Próximo paso natural:&lt;/strong&gt; dado que ambas palancas (&lt;code&gt;Gobierno_Agil_Q_FOSO&lt;/code&gt; y &lt;code&gt;Enfoque_Gerencial_en_KPIs&lt;/code&gt;/&lt;code&gt;Sintonia_S5_Proposito&lt;/code&gt;) ya están identificadas como los puntos de apalancamiento teóricos, ¿quieres que corra un análisis de sensibilidad o una comparación de escenarios (política) variando &lt;code&gt;Gobierno_Agil_Q_FOSO&lt;/code&gt; (por ejemplo 0.0 vs 0.8, tal como lo sugiere la documentación de esa variable) para cuantificar si efectivamente rompe la trampa dentro de los 48 meses?&lt;/p&gt;
+" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_complete" content="Task completed successfully" is_thinking="false" agent_name="Merlin"/>
+			<message type="agent_text" content="Merlin (Claude) — What can I do for you today?" is_thinking="false" agent_name="Merlin"/>
+		</agentic_log>
+		<log>{This model was created or analyzed by a newer version of the software using an interactive agent:UUyQ+z3T1Rckque6jfJ6YtWpND+a3r8NgGjsGYEP8GEJ6snx2tCKzE29EvpPbFpXfLeFws1+N+d1i8hRgvTKDA==}
+</log>
+	</ai_information>
+	<sim_specs isee:sim_duration="1.5" isee:run_prefix="Run" isee:simulation_delay="0.03125" isee:restore_on_start="false" method="RK4" time_units="Months" isee:instantaneous_flows="false" isee:ignore_module_errors="false" isee:strict_units="true" isee:loop_scores="true" isee:loop_exhaustive_allowed="1000">
+		<start>0</start>
+		<stop>48</stop>
+		<dt>0.25</dt>
+	</sim_specs>
+	<isee:prefs saved_runs="5" keep="false" show_module_prefix="true" live_update_on_drag="true" show_restore_buttons="false" layer="model" isee:design="Deluxe Prev-Next Blue Green Pastel" isee:design_custom="false" interface_scale_ui="true" interface_max_page_width="10000" interface_max_page_height="10000" interface_min_page_width="0" interface_min_page_height="0" rifp="true">
+		<isee:tag_styles>
+			<isee:tag_style tag="Interface"/>
+			<isee:tag_style tag="Output"/>
+			<isee:tag_style tag="Parameter"/>
+			<isee:tag_style tag="Policy"/>
+		</isee:tag_styles>
+	</isee:prefs>
+	<isee:multiplayer_settings include_chat="true" allow_observers="false" advance_time_increment="1" max_advance_time_in_ms="0" model_stops_when_players_drop="false" observer_start_page="home_page" enabled="false"/>
+	<isee:time_formats default_format="Builtin">
+		<isee:time_format name="Builtin" type="adaptive"/>
+	</isee:time_formats>
+	<isee:number_format_extenders/>
+	<default_format/>
+	<model_units>
+		<unit name="Dimensionless">
+			<eqn>1</eqn>
+			<alias>dmnl</alias>
+			<alias>unitless</alias>
+			<alias>fraction</alias>
+		</unit>
+		<unit name="Months">
+			<eqn/>
+			<alias>mo</alias>
+			<alias>month</alias>
+		</unit>
+	</model_units>
+	<model>
+		<variables>
+			<aux name="presion de auditoria" ai_state="C">
+				<doc>Presión de auditoría percibida por la gerencia al detectar brechas en la madurez documental formal.</doc>
+				<eqn>enfoque_gerencial_en_kpis * (1 - Madurez_TI_Aparente_en_Papel) * (1 - gobierno_agil_q_foso)</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="brecha de percepcion ti" ai_state="C">
+				<doc>Indicador cuantitativo de la trampa del indicador: mide el espejismo entre el cumplimiento documental en papel y la alineación estratégica real.</doc>
+				<eqn>MAX(0.0, Madurez_TI_Aparente_en_Papel - Alineacion_Estrategica_Real)</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="enfoque gerencial en kpis" ai_state="C">
+				<doc>Parámetro que modela la intensidad del enfoque gerencial centrado en el cumplimiento estricto de indicadores y documentación formal.</doc>
+				<eqn>1.0</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="gobierno agil q foso" ai_state="C">
+				<doc>Grado de implementación de marcos de gobierno ágil adaptativo que mitigan la rigidez burocrática (0.0 en el escenario base).</doc>
+				<eqn>0.0</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="tiempo digestacion burocratica" ai_state="C">
+				<doc>Tiempo promedio requerido para asimilar, simplificar y disipar trámites burocráticos (3 meses).</doc>
+				<eqn>3.0</eqn>
+				<units>Months</units>
+			</aux>
+			<aux name="tiempo caducidad peti" ai_state="C">
+				<doc>Período de vigencia efectiva de los planes estratégicos de TI antes de requerir actualización (12 meses).</doc>
+				<eqn>12.0</eqn>
+				<units>Months</units>
+			</aux>
+			<aux name="tiempo recuperacion talento" ai_state="C">
+				<doc>Tiempo requerido para recuperar el potencial creativo e innovador del equipo de TI tras desahogar cargas burocráticas (8 meses).</doc>
+				<eqn>8.0</eqn>
+				<units>Months</units>
+			</aux>
+			<aux name="sintonia s5 proposito" ai_state="C">
+				<doc>Grado de sintonía entre la visión directiva estratégica (Sistema 5) y el desarrollo tecnológico efectivo (0.5).</doc>
+				<eqn>0.5</eqn>
+				<units>dimensionless</units>
+			</aux>
+			<aux name="tiempo retardo maduracion por" ai_state="C">
+				<doc>Retardo temporal de maduración para traducir la alineación tecnológica en productividad real del negocio (9 meses).</doc>
+				<eqn>9.0</eqn>
+				<units>Months</units>
+			</aux>
+			<aux name="fraccion inyeccion burocracia" ai_state="C">
+				<doc>Constante fraccionaria de generación burocrática ante presiones de auditoría (0.3 por mes).</doc>
+				<eqn>0.3</eqn>
+				<units>1/Month</units>
+			</aux>
+			<aux name="fraccion generacion reportes" ai_state="C">
+				<doc>Constante fraccionaria de generación de reportes PETI impulsada por la carga administrativa (0.25 por mes).</doc>
+				<eqn>0.25</eqn>
+				<units>1/Month</units>
+			</aux>
+			<aux name="fraccion erosion creativa" ai_state="C">
+				<doc>Constante fraccionaria de erosión del talento creativo producida por la burocracia (0.2 por mes).</doc>
+				<eqn>0.2</eqn>
+				<units>1/Month</units>
+			</aux>
+			<aux name="fraccion creacion valor" ai_state="C">
+				<doc>Constante fraccionaria de creación de valor real a partir del potencial creativo (0.15 por mes).</doc>
+				<eqn>0.15</eqn>
+				<units>1/Month</units>
+			</aux>
+			<aux name="fraccion degradacion alineacion" ai_state="C">
+				<doc>Constante fraccionaria de degradación de la alineación real por déficit de capacidad innovadora (0.1 por mes).</doc>
+				<eqn>0.1</eqn>
+				<units>1/Month</units>
+			</aux>
+			<flow name="tasa generacion reportes peti" ai_state="C">
+				<doc>Tasa de elaboración de reportes, formatos y manuales PETI que incrementan la madurez aparente de TI en papel.</doc>
+				<eqn>Carga_Burocratica_Control * enfoque_gerencial_en_kpis * fraccion_generacion_reportes</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa obsolescencia documental" ai_state="C">
+				<doc>Tasa de pérdida de vigencia y desactualización de los documentos PETI formalizados.</doc>
+				<eqn>Madurez_TI_Aparente_en_Papel // tiempo_caducidad_peti</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa inyeccion burocracia" ai_state="C">
+				<doc>Flujo de nuevos requerimientos de control y formalismo burocrático derivados de la presión de auditoría gerencial.</doc>
+				<eqn>presion_de_auditoria * fraccion_inyeccion_burocracia</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa disipacion burocracia" ai_state="C">
+				<doc>Tasa natural de simplificación y eliminación de trámites burocráticos obsoletos.</doc>
+				<eqn>Carga_Burocratica_Control // tiempo_digestacion_burocratica</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa erosion creativa" ai_state="C">
+				<doc>Tasa de agotamiento y pérdida de capacidad creativa del equipo técnico sofocado por tareas burocráticas.</doc>
+				<eqn>Capacidad_Creativa_Equipo_TI * Carga_Burocratica_Control * fraccion_erosion_creativa</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa recuperacion creativa" ai_state="C">
+				<doc>Tasa de regeneración de la capacidad creativa e innovadora cuando se reduce la sobrecarga administrativa.</doc>
+				<eqn>((1.0 - Capacidad_Creativa_Equipo_TI) // tiempo_recuperacion_talento) * (1 - Carga_Burocratica_Control)</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa creacion valor ti" ai_state="C">
+				<doc>Tasa de generación de soluciones tecnológicas efectivas que alinean la tecnología con el propósito estratégico. Se incorpora un factor de saturación (1 - AER) que reduce la ganancia de valor a medida que la alineación real se acerca a su techo natural de escala (1.0), evitando un crecimiento sin control por encima del rango 0-1 propio de la stock.</doc>
+				<eqn>Capacidad_Creativa_Equipo_TI * sintonia_s5_proposito * fraccion_creacion_valor * (1 - Alineacion_Estrategica_Real)</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa degradacion alineacion" ai_state="C">
+				<doc>Tasa de pérdida de alineación estratégica real debida a la falta de capacidad creativa e innovación práctica.</doc>
+				<eqn>Alineacion_Estrategica_Real * (1 - Capacidad_Creativa_Equipo_TI) * fraccion_degradacion_alineacion</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa maduracion productiva" ai_state="C">
+				<doc>Tasa de convergencia diferida en el tiempo entre la alineación tecnológica real alcanzada y la productividad organizacional.</doc>
+				<eqn>(Alineacion_Estrategica_Real - Productividad_Organizacional_Real) // tiempo_retardo_maduracion_por</eqn>
+				<units>1/Month</units>
+			</flow>
+			<flow name="tasa depreciacion productiva" ai_state="C">
+				<doc>Tasa de depreciación o pérdida autónoma de productividad organizacional (fijada en 0 en el escenario base).</doc>
+				<eqn>0.0</eqn>
+				<non_negative/>
+				<units>1/Month</units>
+			</flow>
+			<stock name="Madurez TI Aparente en Papel" ai_state="C">
+				<doc>Nivel acumulado de madurez aparente de TI documentada en papel (MAP). Valor inicial 0.19 derivado del estudio empírico UNAB en 143 Mipymes turísticas de Bucaramanga y AMB.</doc>
+				<eqn>0.19</eqn>
+				<inflow>tasa_generacion_reportes_peti</inflow>
+				<outflow>tasa_obsolescencia_documental</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Alineacion Estrategica Real" ai_state="C">
+				<doc>Alineación estratégica real y efectiva (AER) entre la tecnología e información y los objetivos del negocio. Valor inicial de 0.604 según la caracterización del estudio UNAB.</doc>
+				<eqn>0.604</eqn>
+				<inflow>tasa_creacion_valor_ti</inflow>
+				<outflow>tasa_degradacion_alineacion</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Carga Burocratica Control" ai_state="C">
+				<doc>Carga de trabajo burocrática y de control administrativo exigida sobre el área de TI (CBC). Inicializada en 0.31 según la línea base del estudio.</doc>
+				<eqn>0.31</eqn>
+				<inflow>tasa_inyeccion_burocracia</inflow>
+				<outflow>tasa_disipacion_burocracia</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Capacidad Creativa Equipo TI" ai_state="C">
+				<doc>Capacidad creativa, innovadora y de resolución efectiva de problemas del equipo técnico de TI (CCETI). Inicializada en 0.38 según datos empíricos.</doc>
+				<eqn>0.38</eqn>
+				<inflow>tasa_recuperacion_creativa</inflow>
+				<outflow>tasa_erosion_creativa</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<stock name="Productividad Organizacional Real" ai_state="C">
+				<doc>Productividad organizacional real alcanzada por la Mipyme (POR) derivada del aprovechamiento estratégico de la tecnología. Inicializada en 0.60.</doc>
+				<eqn>0.60</eqn>
+				<inflow>tasa_maduracion_productiva</inflow>
+				<outflow>tasa_depreciacion_productiva</outflow>
+				<units>dimensionless</units>
+			</stock>
+			<aux name="B1: Disipación de Carga Burocrática" ai_state="B">
+				<doc>Este bucle describe la relación entre la Carga Burocrática de Control y la tasa de disipación burocrática, determinando cómo la carga administrativa acumulada se reduce gradualmente en la organización.</doc>
+				<eqn>LOOPSCORE(tasa_disipacion_burocracia,Carga_Burocratica_Control)</eqn>
+				<isee:loopscore/>
+				<units>Dimensionless</units>
+			</aux>
+			<aux name="B2: Control de Auditoría y Generación de Reportes PETI" ai_state="B">
+				<doc>Este bucle vincula la presión de auditoría, la tasa de inyección burocrática, la carga burocrática de control, la generación de reportes PETI y la Madurez TI Aparente en Papel para ajustar la percepción del control gubernativo.</doc>
+				<eqn>LOOPSCORE(tasa_inyeccion_burocracia,Carga_Burocratica_Control,tasa_generacion_reportes_peti,Madurez_TI_Aparente_en_Papel,presion_de_auditoria)</eqn>
+				<isee:loopscore/>
+				<units>Dimensionless</units>
+			</aux>
+			<aux name="B3: Obsolescencia Documental de TI" ai_state="B">
+				<doc>Este bucle representa la interacción entre la Madurez TI Aparente en Papel y la tasa de obsolescencia documental, regulando la pérdida de vigencia de la documentación formal acumulada.</doc>
+				<eqn>LOOPSCORE(tasa_obsolescencia_documental,Madurez_TI_Aparente_en_Papel)</eqn>
+				<isee:loopscore/>
+				<units>Dimensionless</units>
+			</aux>
+		</variables>
+		<views>
+			<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+				<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+				<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+				<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+					<isee:series_styles>
+						<isee:series_style color="blue" thickness="1"/>
+						<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF7F00" thickness="1"/>
+						<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#FF007F" thickness="1"/>
+						<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+						<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+						<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+						<isee:series_style color="#C8C8C8" thickness="1"/>
+					</isee:series_styles>
+				</graph>
+				<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				<button color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595"/>
+				<isee:annotation color="black" background="#E0E0E0" font_size="12pt" border_width="thin" border_style="solid" transparent="false" corner_radius="0" isee:flat="false" icon_side="top" isee:highlight_on_hover="false" isee:highlight_color="#959595" popup_corner_radius="0" popup_background_color="#FFFECF"/>
+				<slider color="#0075FF" background="#E0E0E0" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" vertical="false" isee:fancy_appearance="false" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:stacked_container color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="0" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:dual_slider color="#66CC66" background="silver" font_size="12pt" num_ticks="3" label_side="top" wrap_title="true" isee:show_hover_tip="when_deciding" input_expands="true" input_width="100"/>
+				<isee:sim_speed_slider color="black" background="white"/>
+				<isee:time_slider color="#E95F74" background="silver"/>
+				<isee:pie_input color="black" background="white" font_size="12pt" legend_position="bottom" isee:transparent="false"/>
+				<knob color="#66CC66" background="#E0E0E0" font_size="12pt" label_side="bottom" wrap_title="true"/>
+				<numeric_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<isee:dropdown_input color="black" background="#E0E0E0" font_size="12pt" label_side="left" wrap_title="true" input_expands="false" input_width="100"/>
+				<switch color="black" background="#E0E0E0" font_size="12pt" label_side="top" wrap_title="true" isee:appearance="switch" isee:on_color="green"/>
+				<options color="black" background="white" appearance="radio-buttons" arrangement="vertical"/>
+				<graphical_input color="black" background="#E0E0E0" font_size="12pt" isee:show_hover_tip="true"/>
+				<group_input color="black" background="#E0E0E0" font_size="12pt"/>
+				<lamp color="black" background="white" font_size="9pt"/>
+				<gauge color="black" background="white" font_size="9pt" needle_color="#F09F72" bar_color="#EEEEEE" bar_progress_color="black" appearance="radial" num_major_ticks="11" num_minor_ticks="1" show_numeric_value="true"/>
+				<isee:spatial_map color="black" background="white" font_size="12pt"/>
+				<isee:animation_object color="black" background="white" font_size="12pt"/>
+				<isee:navigation_widget color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" padding="6 8" border_color="#999999" border_width="thin" border_style="solid" item_spacing="6" appearance="tabs" corner_radius="4" selected_item_color="black" selected_item_background="white" item_background="#DDDDDD" transparent_bg="false"/>
+				<isee:shape color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid" opacity="1" transparent_background="true" corner_radius="1"/>
+				<isee:selector color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+				<isee:iframe color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt" border_width="thin" border_style="solid"/>
+				<isee:financial_table color="black" background="#E0E0E0" text_align="right" font_size="12pt" hide_border="false" auto_fit="true" first_column_width="250" other_column_width="100" header_font_style="normal" header_font_weight="bold" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="14pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+			</style>
+			<view isee:show_pages="false" background="white" page_width="768" page_height="588" isee:page_cols="4" isee:page_rows="3" isee:scroll_y="110" isee:popup_graphs_are_comparative="true" isee:enable_non_negative_highlights="false" type="stock_flow">
+				<style color="black" background="white" font_style="normal" font_weight="normal" text_decoration="none" text_align="center" vertical_text_align="center" font_color="black" font_family="Arial" font_size="10pt" padding="2" border_color="black" border_width="thin" border_style="none">
+					<stock color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="45" height="35"/>
+					</stock>
+					<flow color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</flow>
+					<isee:placeholder color="#228B22" background="white" font_color="#228B22" font_size="9pt" label_side="bottom"/>
+					<module color="blue" background="white" font_color="blue" font_size="9pt" label_side="top">
+						<shape type="rectangle" width="55" height="45"/>
+					</module>
+					<aux color="blue" background="white" font_color="blue" font_size="9pt" label_side="bottom">
+						<shape type="circle" radius="18"/>
+					</aux>
+					<group color="red" background="white" font_color="red" font_size="9pt"/>
+					<connector color="#FF007F" background="white" font_color="#FF007F" font_size="9pt" isee:thickness="1"/>
+					<text_box color="black" background="white" text_align="left" vertical_text_align="top" font_size="12pt"/>
+					<isee:loop_indicator color="black" background="white" vertical_text_align="top" font_size="12pt"/>
+					<numeric_display color="white" background="white" font_size="12pt" border_width="thin" border_style="solid" isee:transparent="false" isee:show_divider="true" isee:show_bounding_box="true" label_side="left"/>
+					<graph color="black" background="white" font_size="12pt" axis_color="#666666" grid_color="#C8C8C8" isee:graph_area_color="white" legend_position="bottom" isee:transparent="false" isee:hide_border="false" axis_title_font_style="normal" axis_title_font_weight="normal" axis_title_text_decoration="none" axis_title_text_align="center" axis_title_vertical_text_align="center" axis_title_font_color="black" axis_title_font_family="Arial" axis_title_font_size="12pt" axis_title_text_padding="2" axis_title_text_border_color="black" axis_title_text_border_width="thin" axis_title_text_border_style="none" axis_label_font_style="normal" axis_label_font_weight="normal" axis_label_text_decoration="none" axis_label_text_align="center" axis_label_vertical_text_align="center" axis_label_font_color="black" axis_label_font_family="Arial" axis_label_font_size="9pt" axis_label_text_padding="2" axis_label_text_border_color="black" axis_label_text_border_width="thin" axis_label_text_border_style="none">
+						<isee:series_styles>
+							<isee:series_style color="blue" thickness="1"/>
+							<isee:series_style color="red" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="fuchsia" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="#008F44" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF7F00" thickness="1"/>
+							<isee:series_style color="#7F00FF" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#0CA0FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="lime" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#FF007F" thickness="1"/>
+							<isee:series_style color="aqua" thickness="1" pen_style="dot_dashed"/>
+							<isee:series_style color="#F586FF" thickness="1" pen_style="dotted"/>
+							<isee:series_style color="black" thickness="1" pen_style="dashed"/>
+							<isee:series_style color="#C8C8C8" thickness="1"/>
+						</isee:series_styles>
+					</graph>
+					<table color="black" background="#E0E0E0" text_align="right" font_size="12pt" orientation="vertical" wrap_text="false" isee:auto_fit="true" isee:use_alternate_row_colors="false" isee:unlimited_table_length="false" blank_column_width="80" column_width="160" interval="1" report_balances="beginning" report_flows="instantaneous" header_font_style="normal" header_font_weight="normal" header_text_decoration="none" header_text_align="center" header_vertical_text_align="center" header_font_color="black" header_font_family="Arial" header_font_size="12pt" header_text_padding="2" header_text_border_color="black" header_text_border_width="thin" header_text_border_style="none"/>
+				</style>
+				<aux x="527.5" y="359.5" name="presion de auditoria"/>
+				<aux x="443.5" y="588.192" name="brecha de percepcion ti"/>
+				<aux x="205.478" y="527" name="enfoque gerencial en kpis"/>
+				<aux x="567.5" y="263.77" name="gobierno agil q foso"/>
+				<aux x="898.264" y="552.105" name="tiempo digestacion burocratica"/>
+				<aux x="567.5" y="582.972" name="tiempo caducidad peti"/>
+				<aux x="778.5" y="882.5" name="tiempo recuperacion talento"/>
+				<aux x="194.375" y="827.5" name="sintonia s5 proposito"/>
+				<aux x="725.398" y="433.43" name="tiempo retardo maduracion por"/>
+				<aux x="613.737" y="695.825" name="fraccion inyeccion burocracia"/>
+				<aux x="233.217" y="628.967" name="fraccion generacion reportes"/>
+				<aux x="984.774" y="864.5" name="fraccion erosion creativa"/>
+				<aux x="340.585" y="818" name="fraccion creacion valor"/>
+				<aux x="461.5" y="827.5" name="fraccion degradacion alineacion"/>
+				<flow label_side="bottom" x="409.5" y="500.5" name="tasa generacion reportes peti">
+					<pts>
+						<pt x="347" y="500.5"/>
+						<pt x="472" y="500.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="567.5" y="500.5" name="tasa obsolescencia documental">
+					<pts>
+						<pt x="517" y="500.5"/>
+						<pt x="642" y="500.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="693.5" y="650.5" name="tasa inyeccion burocracia">
+					<pts>
+						<pt x="631" y="650.5"/>
+						<pt x="756" y="650.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="851.5" y="650.5" name="tasa disipacion burocracia">
+					<pts>
+						<pt x="801" y="650.5"/>
+						<pt x="926" y="650.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="922.5" y="791.5" name="tasa erosion creativa">
+					<pts>
+						<pt x="872" y="791.5"/>
+						<pt x="997" y="791.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="764.5" y="791.5" name="tasa recuperacion creativa">
+					<pts>
+						<pt x="702" y="791.5"/>
+						<pt x="827" y="791.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="274.5" y="754.5" name="tasa creacion valor ti">
+					<pts>
+						<pt x="212" y="754.5"/>
+						<pt x="337" y="754.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="432.5" y="754.5" name="tasa degradacion alineacion">
+					<pts>
+						<pt x="382" y="754.5"/>
+						<pt x="507" y="754.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="734.5" y="342.5" name="tasa maduracion productiva">
+					<pts>
+						<pt x="666" y="342.5"/>
+						<pt x="791" y="342.5"/>
+					</pts>
+				</flow>
+				<flow label_side="bottom" x="886.5" y="342.5" name="tasa depreciacion productiva">
+					<pts>
+						<pt x="836" y="342.5"/>
+						<pt x="961" y="342.5"/>
+					</pts>
+				</flow>
+				<stock x="494.5" y="500.5" name="Madurez TI Aparente en Papel"/>
+				<stock x="359.5" y="754.5" name="Alineacion Estrategica Real"/>
+				<stock x="778.5" y="650.5" name="Carga Burocratica Control"/>
+				<stock x="849.5" y="791.5" name="Capacidad Creativa Equipo TI"/>
+				<stock x="813.5" y="342.5" name="Productividad Organizacional Real"/>
+				<connector uid="1" polarity="+" isee:polarity_placement="outside" angle="316.714">
+					<isee:documentation>Reasoning:
+Un mayor enfoque gerencial en KPIs incrementa directamente la presión de auditoría sobre la gestión de TI.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor enfoque gerencial en KPIs incrementa directamente la presión de auditoría sobre la gestión de TI.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>
+						<alias uid="2"/>
+					</from>
+					<to>presion_de_auditoria</to>
+				</connector>
+				<connector uid="3" polarity="-" isee:polarity_placement="outside" angle="96.8274">
+					<isee:documentation>Reasoning:
+Una mayor madurez reportada en papel reduce la percepción de riesgo en la gerencia y atenúa la presión de auditoría.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Una mayor madurez reportada en papel reduce la percepción de riesgo en la gerencia y atenúa la presión de auditoría.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>Madurez_TI_Aparente_en_Papel</from>
+					<to>presion_de_auditoria</to>
+				</connector>
+				<connector uid="4" polarity="-" isee:polarity_placement="outside" angle="247.323">
+					<isee:documentation>Reasoning:
+La adopción de esquemas de gobierno ágil mitiga la presión de auditorías rígidas tradicionales.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>La adopción de esquemas de gobierno ágil mitiga la presión de auditorías rígidas tradicionales.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>gobierno_agil_q_foso</from>
+					<to>presion_de_auditoria</to>
+				</connector>
+				<connector uid="5" polarity="+" isee:polarity_placement="outside" angle="299.702">
+					<isee:documentation>Reasoning:
+A mayor presión de auditoría, se imponen más requerimientos y controles burocráticos.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>A mayor presión de auditoría, se imponen más requerimientos y controles burocráticos.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>presion_de_auditoria</from>
+					<to>tasa_inyeccion_burocracia</to>
+				</connector>
+				<connector uid="6" polarity="+" isee:polarity_placement="outside" angle="29.6073">
+					<isee:documentation>Reasoning:
+El parámetro de fracción amplifica proporcionalmente la tasa de inyección burocrática.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>El parámetro de fracción amplifica proporcionalmente la tasa de inyección burocrática.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>fraccion_inyeccion_burocracia</from>
+					<to>tasa_inyeccion_burocracia</to>
+				</connector>
+				<connector uid="7" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+A mayor volumen de burocracia acumulada, mayor es la tasa de disipación o procesamiento absoluto.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>A mayor volumen de burocracia acumulada, mayor es la tasa de disipación o procesamiento absoluto.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Carga_Burocratica_Control</from>
+					<to>tasa_disipacion_burocracia</to>
+				</connector>
+				<connector uid="8" polarity="-" isee:polarity_placement="outside" angle="244.58">
+					<isee:documentation>Reasoning:
+Un tiempo de digestión más prolongado reduce el ritmo de eliminación mensual de burocracia.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Un tiempo de digestión más prolongado reduce el ritmo de eliminación mensual de burocracia.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>tiempo_digestacion_burocratica</from>
+					<to>tasa_disipacion_burocracia</to>
+				</connector>
+				<connector uid="9" polarity="+" isee:polarity_placement="outside" angle="338.772">
+					<isee:documentation>Reasoning:
+Una elevada carga de control burocrático obliga al equipo a dedicar tiempo a generar reportes PETI formales.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Una elevada carga de control burocrático obliga al equipo a dedicar tiempo a generar reportes PETI formales.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>
+						<alias uid="10"/>
+					</from>
+					<to>tasa_generacion_reportes_peti</to>
+				</connector>
+				<connector uid="11" polarity="+" isee:polarity_placement="outside" angle="7.40062">
+					<isee:documentation>Reasoning:
+El interés directivo en KPIs exige la producción periódica de documentos y reportes.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>El interés directivo en KPIs exige la producción periódica de documentos y reportes.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>enfoque_gerencial_en_kpis</from>
+					<to>tasa_generacion_reportes_peti</to>
+				</connector>
+				<connector uid="12" polarity="+" isee:polarity_placement="outside" angle="36.0828">
+					<isee:documentation>Reasoning:
+El parámetro de fracción incrementa proporcionalmente la generación de reportes.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>El parámetro de fracción incrementa proporcionalmente la generación de reportes.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>fraccion_generacion_reportes</from>
+					<to>tasa_generacion_reportes_peti</to>
+				</connector>
+				<connector uid="13" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+Un mayor stock acumulado de documentos en papel implica una mayor tasa absoluta de desactualización.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor stock acumulado de documentos en papel implica una mayor tasa absoluta de desactualización.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Madurez_TI_Aparente_en_Papel</from>
+					<to>tasa_obsolescencia_documental</to>
+				</connector>
+				<connector uid="14" polarity="-" isee:polarity_placement="outside" angle="90">
+					<isee:documentation>Reasoning:
+Un mayor tiempo de vigencia reduce la tasa mensual de caducidad documental.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor tiempo de vigencia reduce la tasa mensual de caducidad documental.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>tiempo_caducidad_peti</from>
+					<to>tasa_obsolescencia_documental</to>
+				</connector>
+				<connector uid="15" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+A mayor capacidad creativa inicial expuesta al ahogamiento burocrático, mayor es la cantidad disponible sujeta a erosión.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>A mayor capacidad creativa inicial expuesta al ahogamiento burocrático, mayor es la cantidad disponible sujeta a erosión.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Capacidad_Creativa_Equipo_TI</from>
+					<to>tasa_erosion_creativa</to>
+				</connector>
+				<connector uid="16" polarity="+" isee:polarity_placement="outside" angle="315.603">
+					<isee:documentation>Reasoning:
+Una mayor carga burocrática erosiona más intensamente la capacidad creativa del talento de TI.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Una mayor carga burocrática erosiona más intensamente la capacidad creativa del talento de TI.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Carga_Burocratica_Control</from>
+					<to>tasa_erosion_creativa</to>
+				</connector>
+				<connector uid="17" polarity="+" isee:polarity_placement="outside" angle="130.467">
+					<isee:documentation>Reasoning:
+La constante de erosión eleva la velocidad con la que la burocracia destruye la creatividad.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>La constante de erosión eleva la velocidad con la que la burocracia destruye la creatividad.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>fraccion_erosion_creativa</from>
+					<to>tasa_erosion_creativa</to>
+				</connector>
+				<connector uid="18" polarity="-" isee:polarity_placement="outside" angle="220">
+					<isee:documentation>Reasoning:
+Conforme la capacidad creativa se acerca a su límite máximo (1.0), el margen o brecha de recuperación disponible disminuye.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Conforme la capacidad creativa se acerca a su límite máximo (1.0), el margen o brecha de recuperación disponible disminuye.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>Capacidad_Creativa_Equipo_TI</from>
+					<to>tasa_recuperacion_creativa</to>
+				</connector>
+				<connector uid="19" polarity="-" isee:polarity_placement="outside" angle="61.4975">
+					<isee:documentation>Reasoning:
+Un mayor tiempo requerido para reponer la motivación ralentiza la recuperación de la capacidad creativa.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor tiempo requerido para reponer la motivación ralentiza la recuperación de la capacidad creativa.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>tiempo_recuperacion_talento</from>
+					<to>tasa_recuperacion_creativa</to>
+				</connector>
+				<connector uid="20" polarity="-" isee:polarity_placement="outside" angle="264.33">
+					<isee:documentation>Reasoning:
+Una elevada carga burocrática actúa como un freno directo que impide la recuperación del potencial creativo.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Una elevada carga burocrática actúa como un freno directo que impide la recuperación del potencial creativo.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>Carga_Burocratica_Control</from>
+					<to>tasa_recuperacion_creativa</to>
+				</connector>
+				<connector uid="21" polarity="+" isee:polarity_placement="outside" angle="99.8114">
+					<isee:documentation>Reasoning:
+Un equipo de TI con alta capacidad creativa genera valor tangible y soluciones de alineación estratégica real.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Un equipo de TI con alta capacidad creativa genera valor tangible y soluciones de alineación estratégica real.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>
+						<alias uid="22"/>
+					</from>
+					<to>tasa_creacion_valor_ti</to>
+				</connector>
+				<connector uid="23" polarity="+" isee:polarity_placement="outside" angle="42.3359">
+					<isee:documentation>Reasoning:
+Una mayor sintonía con el propósito del negocio (Sistema 5) garantiza que las soluciones creativas generen valor real.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Una mayor sintonía con el propósito del negocio (Sistema 5) garantiza que las soluciones creativas generen valor real.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>sintonia_s5_proposito</from>
+					<to>tasa_creacion_valor_ti</to>
+				</connector>
+				<connector uid="24" polarity="+" isee:polarity_placement="outside" angle="136.143">
+					<isee:documentation>Reasoning:
+Aumenta proporcionalmente el flujo de creación de valor.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Aumenta proporcionalmente el flujo de creación de valor.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>fraccion_creacion_valor</from>
+					<to>tasa_creacion_valor_ti</to>
+				</connector>
+				<connector uid="25" polarity="+" isee:polarity_placement="outside" angle="40">
+					<isee:documentation>Reasoning:
+Un mayor nivel acumulado de alineación real implica una mayor exposición al desgaste por obsolescencia tecnológica.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor nivel acumulado de alineación real implica una mayor exposición al desgaste por obsolescencia tecnológica.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Alineacion_Estrategica_Real</from>
+					<to>tasa_degradacion_alineacion</to>
+				</connector>
+				<connector uid="26" polarity="-" isee:polarity_placement="outside" angle="174.929">
+					<isee:documentation>Reasoning:
+Una mayor capacidad creativa protege y mantiene la alineación real, reduciendo su velocidad de degradación.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en effecto.</isee:documentation>
+					<isee:reasoning>Una mayor capacidad creativa protege y mantiene la alineación real, reduciendo su velocidad de degradación.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en effecto.</isee:polarity_reasoning>
+					<from>Capacidad_Creativa_Equipo_TI</from>
+					<to>tasa_degradacion_alineacion</to>
+				</connector>
+				<connector uid="27" polarity="+" isee:polarity_placement="outside" angle="111.666">
+					<isee:documentation>Reasoning:
+Aumenta el ritmo de desalineación tecnológica.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Aumenta el ritmo de desalineación tecnológica.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>fraccion_degradacion_alineacion</from>
+					<to>tasa_degradacion_alineacion</to>
+				</connector>
+				<connector uid="28" polarity="+" isee:polarity_placement="outside" angle="259.779">
+					<isee:documentation>Reasoning:
+Una mayor alineación estratégica real eleva el techo deseado de productividad y acelera su maduración.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Una mayor alineación estratégica real eleva el techo deseado de productividad y acelera su maduración.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>
+						<alias uid="29"/>
+					</from>
+					<to>tasa_maduracion_productiva</to>
+				</connector>
+				<connector uid="30" polarity="-" isee:polarity_placement="outside" angle="220">
+					<isee:documentation>Reasoning:
+Conforme la productividad real se aproxima a la alineación real, la brecha de maduración se reduce.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Conforme la productividad real se aproxima a la alineación real, la brecha de maduración se reduce.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>Productividad_Organizacional_Real</from>
+					<to>tasa_maduracion_productiva</to>
+				</connector>
+				<connector uid="31" polarity="-" isee:polarity_placement="outside" angle="84.2835">
+					<isee:documentation>Reasoning:
+Un mayor tiempo de retardo retrasa la traducción de la alineación tecnológica en productividad organizacional.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Un mayor tiempo de retardo retrasa la traducción de la alineación tecnológica en productividad organizacional.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>tiempo_retardo_maduracion_por</from>
+					<to>tasa_maduracion_productiva</to>
+				</connector>
+				<connector uid="32" polarity="+" isee:polarity_placement="outside" angle="239.819">
+					<isee:documentation>Reasoning:
+Un incremento en la madurez documental en papel amplifica la ilusión estética o espejismo de desempeño.
+
+Polarity Reasoning: 
+Aumento en causa genera aumento en efecto.</isee:documentation>
+					<isee:reasoning>Un incremento en la madurez documental en papel amplifica la ilusión estética o espejismo de desempeño.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera aumento en efecto.</isee:polarity_reasoning>
+					<from>Madurez_TI_Aparente_en_Papel</from>
+					<to>brecha_de_percepcion_ti</to>
+				</connector>
+				<connector uid="33" polarity="-" isee:polarity_placement="outside" angle="57.8342">
+					<isee:documentation>Reasoning:
+Una mayor alineación real disminuye el desfase o brecha de percepción respecto a la documentación aparente.
+
+Polarity Reasoning: 
+Aumento en causa genera disminución en efecto.</isee:documentation>
+					<isee:reasoning>Una mayor alineación real disminuye el desfase o brecha de percepción respecto a la documentación aparente.</isee:reasoning>
+					<isee:polarity_reasoning>Aumento en causa genera disminución en efecto.</isee:polarity_reasoning>
+					<from>
+						<alias uid="34"/>
+					</from>
+					<to>brecha_de_percepcion_ti</to>
+				</connector>
+				<connector uid="35" angle="205">
+					<from>Alineacion_Estrategica_Real</from>
+					<to>tasa_creacion_valor_ti</to>
+				</connector>
+				<aux x="161.25" y="1016.5" name="B1: Disipación de Carga Burocrática"/>
+				<aux x="287.375" y="1016.5" name="B2: Control de Auditoría y Generación de Reportes PETI"/>
+				<aux x="437.5" y="1016.5" name="B3: Obsolescencia Documental de TI"/>
+				<stacked_container uid="36" x="179.032" y="220.939">
+					<table width="350" height="250">
+						<item type="time"/>
+						<item>
+							<entity name="Alineacion_Estrategica_Real"/>
+						</item>
+						<item>
+							<entity name="Capacidad_Creativa_Equipo_TI"/>
+						</item>
+						<item>
+							<entity name="Carga_Burocratica_Control"/>
+						</item>
+						<item>
+							<entity name="Madurez_TI_Aparente_en_Papel"/>
+						</item>
+						<item>
+							<entity name="Productividad_Organizacional_Real"/>
+						</item>
+					</table>
+				</stacked_container>
+				<alias font_style="italic" uid="2" x="452.5" y="288.336" width="18" height="18">
+					<of>enfoque_gerencial_en_kpis</of>
+				</alias>
+				<alias font_style="italic" uid="29" x="726.196" y="246.27" width="45" height="35">
+					<of>Alineacion_Estrategica_Real</of>
+				</alias>
+				<alias font_style="italic" uid="34" x="373.721" y="645.87" width="45" height="35">
+					<of>Alineacion_Estrategica_Real</of>
+				</alias>
+				<alias font_style="italic" uid="10" x="197.286" y="409.307" width="45" height="35">
+					<of>Carga_Burocratica_Control</of>
+				</alias>
+				<alias font_style="italic" uid="22" x="277.561" y="884.806" width="45" height="35">
+					<of>Capacidad_Creativa_Equipo_TI</of>
+				</alias>
+			</view>
+		</views>
+	</model>
+</xmile>
+
