@@ -1,10 +1,14 @@
 {
-  "title": "Replication Package & Simulator: The Indicator Trap in IT Governance: Unintended Feedback Effects of KPI Surveillance",
+  "title": "Replication Package & Interactive Simulator: The Indicator Trap in IT Governance: Unintended Feedback Effects of KPI Surveillance",
   "upload_type": "software",
-  "description": "Open science replication package accompanying the study submitted to Technology in Society.",
+  "description": "Open-science replication archive and interactive RK4 flight simulator accompanying the study submitted to Technology in Society.",
   "creators": [
     {
       "name": "Jorge Andrick Parra Valencia",
+      "affiliation": "Faculty of Engineering, Universidad Autónoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
+    },
+    {
+      "name": "Verónica Chajín Ortíz",
       "affiliation": "Faculty of Engineering, Universidad Autónoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
     }
   ],
@@ -13,6 +17,7 @@
   "keywords": [
     "System Dynamics",
     "Open Science",
+    "RK4 Simulator",
     "Technology in Society"
   ],
   "publication_date": "2026-11-28"
