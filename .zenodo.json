@@ -1,0 +1,19 @@
+{
+  "title": "Replication Package & Simulator: The Indicator Trap in IT Governance: Unintended Feedback Effects of KPI Surveillance",
+  "upload_type": "software",
+  "description": "Open science replication package accompanying the study submitted to Technology in Society.",
+  "creators": [
+    {
+      "name": "Jorge Andrick Parra Valencia",
+      "affiliation": "Faculty of Engineering, Universidad Autónoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "System Dynamics",
+    "Open Science",
+    "Technology in Society"
+  ],
+  "publication_date": "2026-11-28"
+}
