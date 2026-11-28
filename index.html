@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Indicator Trap in IT Governance: Unintended Feedback Effects of KPI Surveillance — Interactive RK4 Simulator (UNAB)</title>
+  <style>
+    :root { --bg:#f4f7fb; --card:#ffffff; --navy:#0f2648; --teal:#008080; --crimson:#b92323; --gold:#ba7c0e; --border:#dce4ee; }
+    * { box-sizing:border-box; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    body { margin:0; background:var(--bg); color:#1b2430; }
+    header { background:var(--navy); color:#fff; padding:18px 26px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+    header h1 { margin:0; font-size:1.10rem; }
+    header p { margin:4px 0 0; font-size:0.82rem; color:#cbd8ea; }
+    .grid { max-width:1280px; margin:20px auto; padding:0 18px; display:grid; grid-template-columns:330px 1fr; gap:18px; }
+    @media (max-width:900px) { .grid { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:15px; }
+    .presets { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:14px; }
+    button { cursor:pointer; border:1px solid var(--border); background:#f8fafc; color:var(--navy); padding:8px; border-radius:7px; font-weight:600; font-size:0.78rem; }
+    button.primary { background:var(--teal); color:#fff; border-color:var(--teal); grid-column:span 2; }
+    .sl { margin-bottom:11px; font-size:0.8rem; }
+    .sl div { display:flex; justify-content:space-between; font-weight:600; color:#475569; }
+    input[type=range] { width:100%; accent-color:var(--teal); }
+    .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:14px; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:9px; padding:11px; }
+    .kpi .t { font-size:0.7rem; text-transform:uppercase; color:#64748b; }
+    .kpi .v { font-size:1.25rem; font-weight:700; color:var(--navy); margin-top:4px; }
+    .charts { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    svg.chart { width:100%; height:220px; display:block; background:#fff; border:1px solid #eef2f7; border-radius:6px; }
+  </style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>The Indicator Trap in IT Governance: Unintended Feedback Effects of KPI Surveillance — Interactive System Dynamics Flight Simulator</h1>
+    <p>Jorge Andrick Parra Valencia &amp; Verónica Chajín Ortíz (Universidad Autónoma de Bucaramanga (UNAB) &middot; japarra@unab.edu.co) &middot; Empirical Fit: MAPE=4.53%, Theil U=0.0257</p>
+  </div>
+  <div style="background:rgba(255,255,255,0.14);padding:6px 12px;border-radius:999px;font-size:0.76rem;">Technology in Society &middot; Open Science</div>
+</header>
+<div class="grid">
+  <aside class="card">
+    <h3 style="margin-top:0;color:var(--navy);">1. Policy Scenarios (P1–P4)</h3>
+    <div class="presets">
+      <button onclick="setPreset(0.00, 0.095, 9.5, 0)">P1: Baseline</button>
+      <button onclick="setPreset(0.00, 0.075, 8.0, 1)">P2: Adaptive</button>
+      <button onclick="setPreset(0.65, 0.095, 9.5, 0)">P3: Oversight</button>
+      <button onclick="setPreset(0.65, 0.065, 7.5, 1)">P4: Combined</button>
+      <button class="primary" onclick="downloadCSV()">Download RK4 CSV</button>
+    </div>
+    <h3 style="color:var(--navy);">2. Structural Levers</h3>
+    <div class="sl"><div><span>Oversight Intensity (Q<sub>qual</sub>)</span><span id="v_q">0.65</span></div><input id="s_q" type="range" min="0" max="1" step="0.01" value="0.65" oninput="runSim()"></div>
+    <div class="sl"><div><span>Escalation Sensitivity (&lambda;)</span><span id="v_lam">0.095</span></div><input id="s_lam" type="range" min="0.02" max="0.18" step="0.005" value="0.095" oninput="runSim()"></div>
+    <div class="sl"><div><span>Proxy Gain (&delta;)</span><span id="v_del">9.5</span></div><input id="s_del" type="range" min="2" max="16" step="0.5" value="9.5" oninput="runSim()"></div>
+    <div class="sl"><div><span>Erosion Sensitivity (&beta;)</span><span id="v_bet">0.068</span></div><input id="s_bet" type="range" min="0.02" max="0.12" step="0.002" value="0.068" oninput="runSim()"></div>
+  </aside>
+  <main>
+    <div class="kpis">
+      <div class="kpi"><div class="t">Authentic Capability C(120)</div><div class="v" id="k_c">0</div></div>
+      <div class="kpi"><div class="t">Reported KPI P(120)</div><div class="v" id="k_p">0</div></div>
+      <div class="kpi"><div class="t">Gap (P&minus;C)</div><div class="v" id="k_g">0</div></div>
+      <div class="kpi"><div class="t">Surveillance S(120)</div><div class="v" id="k_s">0</div></div>
+    </div>
+    <div class="charts">
+      <div class="card"><h4 style="margin:0 0 6px;">(a) Capability C(t) vs. Reported KPI P(t)</h4><svg id="g_cp" class="chart" viewBox="0 0 540 220"></svg></div>
+      <div class="card"><h4 style="margin:0 0 6px;">(b) Surveillance S(t) &amp; Gap |P&minus;C|</h4><svg id="g_sg" class="chart" viewBox="0 0 540 220"></svg></div>
+    </div>
+  </main>
+</div>
+<script>
+const H = 120, DT = 0.0625;
+let adaptiveMode = 0, lastRows = [];
+function deriv(t, y, p) {
+  const C = Math.max(0.01, Math.min(100, y[0])), P = Math.max(0.01, Math.min(100, y[1])), S = Math.max(0.01, Math.min(2.5, y[2]));
+  const Pstar = adaptiveMode ? (75.0 + 0.12 * (C - 75.0)) : 75.0;
+  return [
+    0.045 * C * (1.0 - C / 100.0) - p.bet * (1.0 - 0.85 * p.q) * S * C,
+    0.32 * C + p.del * Math.pow(S, 1.35) - 0.34 * P,
+    p.lam * ((P - Pstar) / Pstar) * S - 0.032 * S
+  ];
+}
+function sim(p) {
+  let y = [75.0, 70.0, 0.35];
+  const steps = Math.round(H / DT), stride = Math.round(1.0 / DT), out = [];
+  for (let s = 0; s <= steps; s++) {
+    const t = s * DT;
+    if (s % stride === 0) out.push({ t: Math.round(t), C: y[0], P: y[1], S: y[2], G: Math.abs(y[1] - y[0]) });
+    if (s === steps) break;
+    const k1 = deriv(t, y, p);
+    const y2 = y.map((v,i)=>Math.max(0.01, v + 0.5*DT*k1[i])); const k2 = deriv(t+0.5*DT, y2, p);
+    const y3 = y.map((v,i)=>Math.max(0.01, v + 0.5*DT*k2[i])); const k3 = deriv(t+0.5*DT, y3, p);
+    const y4 = y.map((v,i)=>Math.max(0.01, v + DT*k3[i]));     const k4 = deriv(t+DT, y4, p);
+    y = y.map((v,i)=>Math.max(0.01, v + (DT/6.0)*(k1[i]+2*k2[i]+2*k3[i]+k4[i])));
+    y[0] = Math.min(100, y[0]); y[1] = Math.min(100, y[1]); y[2] = Math.min(2.5, y[2]);
+  }
+  return out;
+}
+function drawDual(id, rows, k1, c1, k2, c2, maxFixed) {
+  const svg = document.getElementById(id), ns = "http://www.w3.org/2000/svg";
+  while (svg.firstChild) svg.removeChild(svg.firstChild);
+  const W=540, Ht=220, L=44, R=14, T=12, B=26, maxV = maxFixed || 100;
+  const xp = t => L + (t/H)*(W-L-R), yp = v => Ht - B - (v/maxV)*(Ht-T-B);
+  [[k1,c1,false],[k2,c2,true]].forEach(([k,col,dash])=>{
+    const d = rows.map((r,i)=>(i===0?"M ":"L ")+xp(r.t).toFixed(1)+" "+yp(r[k]).toFixed(1)).join(" ");
+    const path = document.createElementNS(ns,"path");
+    path.setAttribute("d",d); path.setAttribute("fill","none"); path.setAttribute("stroke",col); path.setAttribute("stroke-width","2.6");
+    if (dash) path.setAttribute("stroke-dasharray","6,4");
+    svg.appendChild(path);
+  });
+}
+function setPreset(q, lam, del, adapt) {
+  document.getElementById("s_q").value = q; document.getElementById("s_lam").value = lam; document.getElementById("s_del").value = del; adaptiveMode = adapt; runSim();
+}
+function runSim() {
+  const p = { q: +document.getElementById("s_q").value, lam: +document.getElementById("s_lam").value, del: +document.getElementById("s_del").value, bet: +document.getElementById("s_bet").value };
+  document.getElementById("v_q").textContent = p.q.toFixed(2); document.getElementById("v_lam").textContent = p.lam.toFixed(3); document.getElementById("v_del").textContent = p.del.toFixed(1); document.getElementById("v_bet").textContent = p.bet.toFixed(3);
+  lastRows = sim(p); const f = lastRows[lastRows.length - 1];
+  document.getElementById("k_c").textContent = f.C.toFixed(1) + " pts"; document.getElementById("k_p").textContent = f.P.toFixed(1) + " pts";
+  document.getElementById("k_g").textContent = (f.P - f.C >= 0 ? "+" : "") + (f.P - f.C).toFixed(1); document.getElementById("k_s").textContent = f.S.toFixed(2) + " idx";
+  drawDual("g_cp", lastRows, "C", "#008080", "P", "#0f2648", 100); drawDual("g_sg", lastRows, "G", "#ba7c0e", "S", "#b92323", 70);
+}
+function downloadCSV() {
+  const hdr = "Month,C,P,S,Gap\n";
+  const body = lastRows.map(r=>[r.t,r.C.toFixed(3),r.P.toFixed(3),r.S.toFixed(4),r.G.toFixed(3)].join(",")).join("\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([hdr+body], {type:"text/csv"})); a.download = "sim_2026_trampa_indicador_veronica.csv"; a.click();
+}
+runSim();
+</script>
+</body>
+</html>
